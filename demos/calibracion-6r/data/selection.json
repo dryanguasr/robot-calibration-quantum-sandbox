@@ -1,0 +1,2533 @@
+{
+  "selected_advance_s": 0.08,
+  "mean_robot_rmse_measured_mm": {
+    "0.0": 18.4538045007114,
+    "0.04": 13.453793780870786,
+    "0.08": 10.565251769578074,
+    "0.12": 11.511874736992022,
+    "0.16": 15.437552857163551,
+    "0.2": 19.728126038759896
+  },
+  "validation": [
+    {
+      "seed": 20261,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 13.5250326918611
+    },
+    {
+      "seed": 20261,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 8.889490303624342
+    },
+    {
+      "seed": 20261,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.37855910187206
+    },
+    {
+      "seed": 20261,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.510859391642377
+    },
+    {
+      "seed": 20261,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.753566491153679
+    },
+    {
+      "seed": 20261,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 21.2653768935779
+    },
+    {
+      "seed": 20261,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 21.196240835042907
+    },
+    {
+      "seed": 20261,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 15.686909036321167
+    },
+    {
+      "seed": 20261,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 12.02701088826231
+    },
+    {
+      "seed": 20261,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 12.045935480086909
+    },
+    {
+      "seed": 20261,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.277432285702423
+    },
+    {
+      "seed": 20261,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 18.516762156519167
+    },
+    {
+      "seed": 20262,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.36496191077791
+    },
+    {
+      "seed": 20262,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.461447546580104
+    },
+    {
+      "seed": 20262,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.216058052007122
+    },
+    {
+      "seed": 20262,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.759523277140769
+    },
+    {
+      "seed": 20262,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.83193251969452
+    },
+    {
+      "seed": 20262,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.294314677988755
+    },
+    {
+      "seed": 20262,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.82983287307547
+    },
+    {
+      "seed": 20262,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.420291563060104
+    },
+    {
+      "seed": 20262,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.799446233554683
+    },
+    {
+      "seed": 20262,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.594818598496806
+    },
+    {
+      "seed": 20262,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.52124732417583
+    },
+    {
+      "seed": 20262,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.6103416036078
+    },
+    {
+      "seed": 20263,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 13.810808485870629
+    },
+    {
+      "seed": 20263,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.420916309072117
+    },
+    {
+      "seed": 20263,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 8.171745670272655
+    },
+    {
+      "seed": 20263,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 11.229309091704009
+    },
+    {
+      "seed": 20263,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 16.36401250115538
+    },
+    {
+      "seed": 20263,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 21.817688606469922
+    },
+    {
+      "seed": 20263,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.718536236062217
+    },
+    {
+      "seed": 20263,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.30615847130335
+    },
+    {
+      "seed": 20263,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.693916944966993
+    },
+    {
+      "seed": 20263,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.573955755068399
+    },
+    {
+      "seed": 20263,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.538194129747836
+    },
+    {
+      "seed": 20263,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.62449905983536
+    },
+    {
+      "seed": 20264,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 13.632445850207384
+    },
+    {
+      "seed": 20264,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 8.895030179897674
+    },
+    {
+      "seed": 20264,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.157945283113799
+    },
+    {
+      "seed": 20264,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.17145785152333
+    },
+    {
+      "seed": 20264,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.389175294018742
+    },
+    {
+      "seed": 20264,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.889198282174387
+    },
+    {
+      "seed": 20264,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 21.982105263344017
+    },
+    {
+      "seed": 20264,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 16.676330400265357
+    },
+    {
+      "seed": 20264,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 13.245270619095212
+    },
+    {
+      "seed": 20264,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 13.232979561007298
+    },
+    {
+      "seed": 20264,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 16.1800001755531
+    },
+    {
+      "seed": 20264,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 19.23448693042162
+    },
+    {
+      "seed": 20265,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 14.483684784385309
+    },
+    {
+      "seed": 20265,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 9.54761661353373
+    },
+    {
+      "seed": 20265,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 7.388932217890192
+    },
+    {
+      "seed": 20265,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 10.06457747484709
+    },
+    {
+      "seed": 20265,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.224936899479255
+    },
+    {
+      "seed": 20265,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 20.753164751302716
+    },
+    {
+      "seed": 20265,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.646404295922018
+    },
+    {
+      "seed": 20265,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.180727247379156
+    },
+    {
+      "seed": 20265,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.511334605652337
+    },
+    {
+      "seed": 20265,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.259055835609477
+    },
+    {
+      "seed": 20265,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.29216628892243
+    },
+    {
+      "seed": 20265,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.45132455495166
+    },
+    {
+      "seed": 20266,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 15.679591396307478
+    },
+    {
+      "seed": 20266,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 10.630985464253566
+    },
+    {
+      "seed": 20266,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.710537166920509
+    },
+    {
+      "seed": 20266,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.299729364532098
+    },
+    {
+      "seed": 20266,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 13.971527035525916
+    },
+    {
+      "seed": 20266,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 19.29621887575412
+    },
+    {
+      "seed": 20266,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.91635701045531
+    },
+    {
+      "seed": 20266,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.534060722781682
+    },
+    {
+      "seed": 20266,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.848557442794514
+    },
+    {
+      "seed": 20266,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.472922209855763
+    },
+    {
+      "seed": 20266,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.303730538940938
+    },
+    {
+      "seed": 20266,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.376162482857378
+    },
+    {
+      "seed": 20267,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 15.378755616432121
+    },
+    {
+      "seed": 20267,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 10.525981792150862
+    },
+    {
+      "seed": 20267,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 8.049358028461086
+    },
+    {
+      "seed": 20267,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.991615029619135
+    },
+    {
+      "seed": 20267,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.748683112457815
+    },
+    {
+      "seed": 20267,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.06703773237197
+    },
+    {
+      "seed": 20267,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 21.66972695085075
+    },
+    {
+      "seed": 20267,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 16.110591706724968
+    },
+    {
+      "seed": 20267,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 12.287206947292926
+    },
+    {
+      "seed": 20267,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 12.00250399590884
+    },
+    {
+      "seed": 20267,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.045137305191497
+    },
+    {
+      "seed": 20267,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 18.231758007300304
+    },
+    {
+      "seed": 20268,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 13.51976833822264
+    },
+    {
+      "seed": 20268,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 8.78762029101545
+    },
+    {
+      "seed": 20268,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.094463763482482
+    },
+    {
+      "seed": 20268,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.173344202110599
+    },
+    {
+      "seed": 20268,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.422699072867282
+    },
+    {
+      "seed": 20268,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.930920410643648
+    },
+    {
+      "seed": 20268,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 22.56375127166919
+    },
+    {
+      "seed": 20268,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 17.047873705507133
+    },
+    {
+      "seed": 20268,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 13.219733784858002
+    },
+    {
+      "seed": 20268,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.609790509580108
+    },
+    {
+      "seed": 20268,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.300634699733237
+    },
+    {
+      "seed": 20268,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.32494062505263
+    },
+    {
+      "seed": 20269,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.401882385764486
+    },
+    {
+      "seed": 20269,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.527517006691742
+    },
+    {
+      "seed": 20269,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.299312723387781
+    },
+    {
+      "seed": 20269,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.808588965581613
+    },
+    {
+      "seed": 20269,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.853735186767329
+    },
+    {
+      "seed": 20269,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.29756316719746
+    },
+    {
+      "seed": 20269,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.830639384154292
+    },
+    {
+      "seed": 20269,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.34624090894294
+    },
+    {
+      "seed": 20269,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.618168381277224
+    },
+    {
+      "seed": 20269,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.208277596777823
+    },
+    {
+      "seed": 20269,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.086872340445483
+    },
+    {
+      "seed": 20269,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.19369912753825
+    },
+    {
+      "seed": 20270,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 12.94871270343603
+    },
+    {
+      "seed": 20270,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 8.67768563425347
+    },
+    {
+      "seed": 20270,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 7.6371865733494575
+    },
+    {
+      "seed": 20270,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 10.863719309170254
+    },
+    {
+      "seed": 20270,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.978651299329712
+    },
+    {
+      "seed": 20270,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 21.414192842235718
+    },
+    {
+      "seed": 20270,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 22.506728610497966
+    },
+    {
+      "seed": 20270,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 17.193181164358315
+    },
+    {
+      "seed": 20270,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 13.677026918842495
+    },
+    {
+      "seed": 20270,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 13.403246258716536
+    },
+    {
+      "seed": 20270,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 16.111188185625792
+    },
+    {
+      "seed": 20270,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 19.039663212393588
+    },
+    {
+      "seed": 20271,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.023223457917041
+    },
+    {
+      "seed": 20271,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.28775554324868
+    },
+    {
+      "seed": 20271,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.420127929880497
+    },
+    {
+      "seed": 20271,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.20864314622844
+    },
+    {
+      "seed": 20271,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.311482412128532
+    },
+    {
+      "seed": 20271,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.756280193304825
+    },
+    {
+      "seed": 20271,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 21.83940737862073
+    },
+    {
+      "seed": 20271,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 16.372301539453016
+    },
+    {
+      "seed": 20271,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 12.656803791527214
+    },
+    {
+      "seed": 20271,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 12.328523293263908
+    },
+    {
+      "seed": 20271,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.256493362598329
+    },
+    {
+      "seed": 20271,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 18.396873963286914
+    },
+    {
+      "seed": 20272,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.488413259234134
+    },
+    {
+      "seed": 20272,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.896216919312861
+    },
+    {
+      "seed": 20272,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 8.122268493204787
+    },
+    {
+      "seed": 20272,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.741001504629388
+    },
+    {
+      "seed": 20272,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.714463350480912
+    },
+    {
+      "seed": 20272,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 21.114969403499604
+    },
+    {
+      "seed": 20272,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 21.08942117121474
+    },
+    {
+      "seed": 20272,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 15.795166743856946
+    },
+    {
+      "seed": 20272,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 12.18613261924949
+    },
+    {
+      "seed": 20272,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 11.961565919994621
+    },
+    {
+      "seed": 20272,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 14.937466284570792
+    },
+    {
+      "seed": 20272,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 18.077816818907582
+    },
+    {
+      "seed": 20273,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 13.738978330291213
+    },
+    {
+      "seed": 20273,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 8.95959545226177
+    },
+    {
+      "seed": 20273,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.143964201220543
+    },
+    {
+      "seed": 20273,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.113252379862528
+    },
+    {
+      "seed": 20273,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.342115988835348
+    },
+    {
+      "seed": 20273,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.862315857911028
+    },
+    {
+      "seed": 20273,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 22.22204271598224
+    },
+    {
+      "seed": 20273,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.914269711517207
+    },
+    {
+      "seed": 20273,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 13.466796435193285
+    },
+    {
+      "seed": 20273,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 13.313297524954988
+    },
+    {
+      "seed": 20273,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 16.172063281763183
+    },
+    {
+      "seed": 20273,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 19.194064946127675
+    },
+    {
+      "seed": 20274,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.16299075439533
+    },
+    {
+      "seed": 20274,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.274501278999255
+    },
+    {
+      "seed": 20274,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.107533581773556
+    },
+    {
+      "seed": 20274,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.764872914799978
+    },
+    {
+      "seed": 20274,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.900203424605586
+    },
+    {
+      "seed": 20274,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.382163324688424
+    },
+    {
+      "seed": 20274,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.905793992291642
+    },
+    {
+      "seed": 20274,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.511432468522532
+    },
+    {
+      "seed": 20274,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.933009354688549
+    },
+    {
+      "seed": 20274,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.67641031737574
+    },
+    {
+      "seed": 20274,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.564543833184533
+    },
+    {
+      "seed": 20274,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.626258263367724
+    },
+    {
+      "seed": 20275,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 13.696470767229439
+    },
+    {
+      "seed": 20275,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 9.44230258818839
+    },
+    {
+      "seed": 20275,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 8.155602430148532
+    },
+    {
+      "seed": 20275,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 10.997816908846634
+    },
+    {
+      "seed": 20275,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.905470207162258
+    },
+    {
+      "seed": 20275,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 21.208036110365136
+    },
+    {
+      "seed": 20275,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.87534862220042
+    },
+    {
+      "seed": 20275,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.417446018313314
+    },
+    {
+      "seed": 20275,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.734501753762466
+    },
+    {
+      "seed": 20275,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.392309214196835
+    },
+    {
+      "seed": 20275,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.24101752986339
+    },
+    {
+      "seed": 20275,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.30019376292958
+    },
+    {
+      "seed": 20276,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.68382500138605
+    },
+    {
+      "seed": 20276,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.782418716745003
+    },
+    {
+      "seed": 20276,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.429340630774384
+    },
+    {
+      "seed": 20276,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.765877237556243
+    },
+    {
+      "seed": 20276,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.746115218307379
+    },
+    {
+      "seed": 20276,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.17199654125759
+    },
+    {
+      "seed": 20276,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 22.163654492150606
+    },
+    {
+      "seed": 20276,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 16.706949329586923
+    },
+    {
+      "seed": 20276,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 13.028749099406527
+    },
+    {
+      "seed": 20276,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 12.764728104731088
+    },
+    {
+      "seed": 20276,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.641318927215533
+    },
+    {
+      "seed": 20276,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 18.674609650416823
+    },
+    {
+      "seed": 20277,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 13.797899572720336
+    },
+    {
+      "seed": 20277,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 8.96935959513952
+    },
+    {
+      "seed": 20277,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.048774632150836
+    },
+    {
+      "seed": 20277,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.966877246391297
+    },
+    {
+      "seed": 20277,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.19199177777276
+    },
+    {
+      "seed": 20277,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.710499171444013
+    },
+    {
+      "seed": 20277,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.90977557469168
+    },
+    {
+      "seed": 20277,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.522942582836798
+    },
+    {
+      "seed": 20277,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.977948946985641
+    },
+    {
+      "seed": 20277,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.800641312687526
+    },
+    {
+      "seed": 20277,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.745303480446626
+    },
+    {
+      "seed": 20277,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.826659763871564
+    },
+    {
+      "seed": 20278,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 14.76572838644005
+    },
+    {
+      "seed": 20278,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 9.689847350538601
+    },
+    {
+      "seed": 20278,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 7.182053851705163
+    },
+    {
+      "seed": 20278,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 9.611396545029661
+    },
+    {
+      "seed": 20278,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 14.744158085161395
+    },
+    {
+      "seed": 20278,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 20.297314297576108
+    },
+    {
+      "seed": 20278,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.67930235985256
+    },
+    {
+      "seed": 20278,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.290294341585472
+    },
+    {
+      "seed": 20278,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.627861561963408
+    },
+    {
+      "seed": 20278,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.369094657442535
+    },
+    {
+      "seed": 20278,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.299667120608072
+    },
+    {
+      "seed": 20278,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.422009785165194
+    },
+    {
+      "seed": 20279,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 13.290822319799934
+    },
+    {
+      "seed": 20279,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 8.667780159459383
+    },
+    {
+      "seed": 20279,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 7.023636181881422
+    },
+    {
+      "seed": 20279,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 10.026099756155292
+    },
+    {
+      "seed": 20279,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.15974858673781
+    },
+    {
+      "seed": 20279,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 20.563638363998482
+    },
+    {
+      "seed": 20279,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 22.219095794635816
+    },
+    {
+      "seed": 20279,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 16.77968549014326
+    },
+    {
+      "seed": 20279,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 13.150905886439583
+    },
+    {
+      "seed": 20279,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 12.97003039735376
+    },
+    {
+      "seed": 20279,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.86895189439599
+    },
+    {
+      "seed": 20279,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 18.95393958481321
+    },
+    {
+      "seed": 20280,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 15.045390005568152
+    },
+    {
+      "seed": 20280,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 10.356289425825775
+    },
+    {
+      "seed": 20280,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 8.234803047778351
+    },
+    {
+      "seed": 20280,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.460552522764083
+    },
+    {
+      "seed": 20280,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.272809685168891
+    },
+    {
+      "seed": 20280,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.598735185354744
+    },
+    {
+      "seed": 20280,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.769947896917007
+    },
+    {
+      "seed": 20280,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.21904621465844
+    },
+    {
+      "seed": 20280,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.41143596656697
+    },
+    {
+      "seed": 20280,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.003550617865377
+    },
+    {
+      "seed": 20280,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.940922532794144
+    },
+    {
+      "seed": 20280,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.05540097258284
+    },
+    {
+      "seed": 20281,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.127949935150719
+    },
+    {
+      "seed": 20281,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.288115209451162
+    },
+    {
+      "seed": 20281,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.236558370080087
+    },
+    {
+      "seed": 20281,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.956173019283666
+    },
+    {
+      "seed": 20281,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.075920974152012
+    },
+    {
+      "seed": 20281,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.551174675985305
+    },
+    {
+      "seed": 20281,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.752949047814102
+    },
+    {
+      "seed": 20281,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.309615349804872
+    },
+    {
+      "seed": 20281,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.66714195844572
+    },
+    {
+      "seed": 20281,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.384791913987826
+    },
+    {
+      "seed": 20281,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.28911046594003
+    },
+    {
+      "seed": 20281,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.372868842869046
+    },
+    {
+      "seed": 20282,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 12.653222741647136
+    },
+    {
+      "seed": 20282,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 8.356463909315318
+    },
+    {
+      "seed": 20282,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.672443996823495
+    },
+    {
+      "seed": 20282,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 11.334816794992527
+    },
+    {
+      "seed": 20282,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 16.71461867169811
+    },
+    {
+      "seed": 20282,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 22.268506981770283
+    },
+    {
+      "seed": 20282,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 22.678558996143376
+    },
+    {
+      "seed": 20282,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 17.377711442072023
+    },
+    {
+      "seed": 20282,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 13.889662892514934
+    },
+    {
+      "seed": 20282,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 13.634520945650188
+    },
+    {
+      "seed": 20282,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 16.382015764418643
+    },
+    {
+      "seed": 20282,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 19.34243341090864
+    },
+    {
+      "seed": 20283,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.17654941435642
+    },
+    {
+      "seed": 20283,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.244754955853995
+    },
+    {
+      "seed": 20283,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.001250230342912
+    },
+    {
+      "seed": 20283,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 9.639067518662856
+    },
+    {
+      "seed": 20283,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.782097076458072
+    },
+    {
+      "seed": 20283,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.272064200016544
+    },
+    {
+      "seed": 20283,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 22.576973441777117
+    },
+    {
+      "seed": 20283,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 17.192473261435413
+    },
+    {
+      "seed": 20283,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 13.545365884428795
+    },
+    {
+      "seed": 20283,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 13.094819130897879
+    },
+    {
+      "seed": 20283,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.756662742110148
+    },
+    {
+      "seed": 20283,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.72858730129265
+    },
+    {
+      "seed": 20284,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 15.140043496166314
+    },
+    {
+      "seed": 20284,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 10.34913206820071
+    },
+    {
+      "seed": 20284,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 8.03117742833314
+    },
+    {
+      "seed": 20284,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.132485758456603
+    },
+    {
+      "seed": 20284,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.916964977620983
+    },
+    {
+      "seed": 20284,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.243961425009346
+    },
+    {
+      "seed": 20284,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.347317649354256
+    },
+    {
+      "seed": 20284,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 15.884411605897515
+    },
+    {
+      "seed": 20284,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.136866177183718
+    },
+    {
+      "seed": 20284,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 11.87573799365069
+    },
+    {
+      "seed": 20284,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.916423801918775
+    },
+    {
+      "seed": 20284,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.080634502317725
+    },
+    {
+      "seed": 20285,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 14.289737553916021
+    },
+    {
+      "seed": 20285,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.491000259597243
+    },
+    {
+      "seed": 20285,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.447279925466035
+    },
+    {
+      "seed": 20285,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.08332115879251
+    },
+    {
+      "seed": 20285,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.15570975358568
+    },
+    {
+      "seed": 20285,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.61784640532622
+    },
+    {
+      "seed": 20285,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.69194225820675
+    },
+    {
+      "seed": 20285,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.258657402446463
+    },
+    {
+      "seed": 20285,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.59680402890928
+    },
+    {
+      "seed": 20285,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.392973071425562
+    },
+    {
+      "seed": 20285,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.413074792310809
+    },
+    {
+      "seed": 20285,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.569738130734333
+    },
+    {
+      "seed": 20286,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 15.792763685783799
+    },
+    {
+      "seed": 20286,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 10.978056425639144
+    },
+    {
+      "seed": 20286,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 8.45908770804316
+    },
+    {
+      "seed": 20286,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.186798404937948
+    },
+    {
+      "seed": 20286,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 14.78094630055139
+    },
+    {
+      "seed": 20286,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 20.03297881091737
+    },
+    {
+      "seed": 20286,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.3943404232518
+    },
+    {
+      "seed": 20286,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.112851402011255
+    },
+    {
+      "seed": 20286,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.69355994206293
+    },
+    {
+      "seed": 20286,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.709984146300538
+    },
+    {
+      "seed": 20286,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.77260706304459
+    },
+    {
+      "seed": 20286,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.922970391494783
+    },
+    {
+      "seed": 20287,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 12.552341185094253
+    },
+    {
+      "seed": 20287,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 8.261702067426896
+    },
+    {
+      "seed": 20287,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.622026131592324
+    },
+    {
+      "seed": 20287,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 11.333034907889274
+    },
+    {
+      "seed": 20287,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 16.75450581838129
+    },
+    {
+      "seed": 20287,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 22.338487510915073
+    },
+    {
+      "seed": 20287,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 23.158503877345716
+    },
+    {
+      "seed": 20287,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 17.82932776264228
+    },
+    {
+      "seed": 20287,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 14.31038702529834
+    },
+    {
+      "seed": 20287,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 14.02048983720326
+    },
+    {
+      "seed": 20287,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 16.73053915908099
+    },
+    {
+      "seed": 20287,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 19.707395729112868
+    },
+    {
+      "seed": 20288,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 30,
+      "rmse_measured_mm": 13.553460119385553
+    },
+    {
+      "seed": 20288,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 30,
+      "rmse_measured_mm": 9.352205569359642
+    },
+    {
+      "seed": 20288,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 30,
+      "rmse_measured_mm": 8.036370181607923
+    },
+    {
+      "seed": 20288,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 30,
+      "rmse_measured_mm": 10.783629718727031
+    },
+    {
+      "seed": 20288,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 30,
+      "rmse_measured_mm": 15.612445427374446
+    },
+    {
+      "seed": 20288,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 30,
+      "rmse_measured_mm": 20.839484254027543
+    },
+    {
+      "seed": 20288,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.74143855477242
+    },
+    {
+      "seed": 20288,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.32818795968598
+    },
+    {
+      "seed": 20288,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.699207290451245
+    },
+    {
+      "seed": 20288,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.520182527915106
+    },
+    {
+      "seed": 20288,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.48431378913523
+    },
+    {
+      "seed": 20288,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.582692925775767
+    },
+    {
+      "seed": 20289,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 13.990915000233526
+    },
+    {
+      "seed": 20289,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 9.353123754568836
+    },
+    {
+      "seed": 20289,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 7.66036720609209
+    },
+    {
+      "seed": 20289,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 10.517381049916281
+    },
+    {
+      "seed": 20289,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.630747885082501
+    },
+    {
+      "seed": 20289,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 21.087970341871003
+    },
+    {
+      "seed": 20289,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.957927034289128
+    },
+    {
+      "seed": 20289,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.575070376511164
+    },
+    {
+      "seed": 20289,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 13.015572943696494
+    },
+    {
+      "seed": 20289,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.850781672336835
+    },
+    {
+      "seed": 20289,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.769100366977348
+    },
+    {
+      "seed": 20289,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.81455661567388
+    },
+    {
+      "seed": 20290,
+      "group": "p2-point_to_point",
+      "advance_s": 0.0,
+      "n": 31,
+      "rmse_measured_mm": 14.369882720550201
+    },
+    {
+      "seed": 20290,
+      "group": "p2-point_to_point",
+      "advance_s": 0.04,
+      "n": 31,
+      "rmse_measured_mm": 9.53951101892925
+    },
+    {
+      "seed": 20290,
+      "group": "p2-point_to_point",
+      "advance_s": 0.08,
+      "n": 31,
+      "rmse_measured_mm": 7.5699179680161715
+    },
+    {
+      "seed": 20290,
+      "group": "p2-point_to_point",
+      "advance_s": 0.12,
+      "n": 31,
+      "rmse_measured_mm": 10.332833032117616
+    },
+    {
+      "seed": 20290,
+      "group": "p2-point_to_point",
+      "advance_s": 0.16,
+      "n": 31,
+      "rmse_measured_mm": 15.497005985093702
+    },
+    {
+      "seed": 20290,
+      "group": "p2-point_to_point",
+      "advance_s": 0.2,
+      "n": 31,
+      "rmse_measured_mm": 21.033269093156548
+    },
+    {
+      "seed": 20290,
+      "group": "p2-sinusoid",
+      "advance_s": 0.0,
+      "n": 32,
+      "rmse_measured_mm": 21.81530666991413
+    },
+    {
+      "seed": 20290,
+      "group": "p2-sinusoid",
+      "advance_s": 0.04,
+      "n": 32,
+      "rmse_measured_mm": 16.381911828344602
+    },
+    {
+      "seed": 20290,
+      "group": "p2-sinusoid",
+      "advance_s": 0.08,
+      "n": 32,
+      "rmse_measured_mm": 12.742008647108907
+    },
+    {
+      "seed": 20290,
+      "group": "p2-sinusoid",
+      "advance_s": 0.12,
+      "n": 32,
+      "rmse_measured_mm": 12.52290848199414
+    },
+    {
+      "seed": 20290,
+      "group": "p2-sinusoid",
+      "advance_s": 0.16,
+      "n": 32,
+      "rmse_measured_mm": 15.509946667315385
+    },
+    {
+      "seed": 20290,
+      "group": "p2-sinusoid",
+      "advance_s": 0.2,
+      "n": 32,
+      "rmse_measured_mm": 18.62662930431505
+    }
+  ]
+}

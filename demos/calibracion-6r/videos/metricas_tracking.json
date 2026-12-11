@@ -1,0 +1,77 @@
+{
+  "scenario": "L2",
+  "control_frequency_hz": 72,
+  "simulation_duration_s": 7.8,
+  "payload_kg": 0.3,
+  "seed": 20261,
+  "plant_config": {
+    "backlash_rad": 0.006,
+    "deadband_rad": 0.00025,
+    "deadband_asymmetry_rad": 0.00015,
+    "hysteresis_rad": 0.0009,
+    "hysteresis_travel_rad": 0.08,
+    "gear_error": 0.0012,
+    "coupling_rad": 0.0008,
+    "compliance_rad_per_nm": 0.0018,
+    "thermal_rad_per_k": 0.00045,
+    "ambient_k": 293.15,
+    "heating_k_per_s": 0.2,
+    "cooling_time_s": 55.0,
+    "servo_bandwidth_rad_s": 20.0,
+    "damping_ratio": 0.9,
+    "integral_rate_per_s": 1.5,
+    "drive_delay_s": 0.007,
+    "feedback_delay_s": 0.002,
+    "coulomb_nm": 0.035,
+    "breakaway_excess_nm": 0.025,
+    "viscous_nm_s_per_rad": 0.01,
+    "stribeck_speed_rad_s": 0.035,
+    "gravity_residual": 0.05,
+    "disturbance_nm": 0.008,
+    "speed_limit_rad_s": 3.0,
+    "effort_limit_nm": 6.0,
+    "signal_limit": 1.0,
+    "integration_step_s": 0.004
+  },
+  "offset_file": "results/full-20261211/calibration/offsets.json",
+  "offset_file_sha256": "24349f33d498e968ad714f4e3f99224dd2cb6d6124a82d51b0d01b8ba597db07",
+  "static_offsets_rad": [
+    -0.0003555148463432888,
+    -0.01207721672490761,
+    0.012057993145026358,
+    0.002422432872179181,
+    -0.006212841791244886,
+    0.001703837678086858
+  ],
+  "before": {
+    "position_rmse_mm": 15.615198315247882,
+    "position_p95_mm": 32.863857873452815,
+    "position_max_mm": 38.1136435253753,
+    "orientation_rmse_deg": 0.6494260961872309
+  },
+  "after": {
+    "position_rmse_mm": 7.828998134144367,
+    "position_p95_mm": 16.27979171680672,
+    "position_max_mm": 18.087740108693794,
+    "orientation_rmse_deg": 0.41462930935820985
+  },
+  "treatment_before": "Sin calibración",
+  "treatment_after": "Calibración + avance causal",
+  "static_only": {
+    "position_rmse_mm": 15.375360173892387,
+    "position_p95_mm": 32.861314212878085,
+    "position_max_mm": 37.45919582838115,
+    "orientation_rmse_deg": 0.4229459766119899
+  },
+  "dynamic_compensation": {
+    "advance_s": 0.08,
+    "method": "avance causal con diferencia hacia atrás de la referencia articular",
+    "max_dynamic_correction_rad": 0.1,
+    "selection_source": "demos/calibracion-6r/data/selection.json",
+    "selection_sha256": "4c02ae9eb0201f182476c84ecf15710b1389e194d6682ea48d15171803046e14",
+    "controller_source": "demos/calibracion-6r/controller.py",
+    "controller_sha256": "c4ffa38bb1ba15872fd28ab81eebeb37a5d74db9458d49318ea076c88d7d943a",
+    "n_correction_clipped": 0,
+    "n_joint_limit_clipped": 0
+  }
+}

@@ -2,6 +2,21 @@
 
 Banco experimental en CPU para estudiar la exactitud de un manipulador 6R, el diseño de mediciones de calibración mediante QUBO y la protección de sus parámetros con firmas poscuánticas. La geometría y la instrumentación son sintéticas. El ajuste utiliza el encoder y la metrología externa. La pose física simulada sirve de referencia independiente al evaluar.
 
+## Demos de calibración 6R
+
+Los renders comparan el mismo brazo sintético sin calibración y después del ajuste. En el seguimiento de la figura ocho, el ajuste de offsets con avance causal reduce el RMSE de posición de **15,62 a 7,83 mm**. Con offsets solos resulta **15,38 mm**. La recogida y colocación aplica el ajuste de offsets y ambos ensayos completan el depósito. [Métricas de seguimiento](demos/calibracion-6r/videos/metricas_tracking.json) · [Métricas de recogida y colocación](demos/calibracion-6r/videos/metricas_pick.json)
+
+| Demo | Vistas | Video |
+| --- | --- | --- |
+| Seguimiento de trayectoria | Cuatro vistas con isométricas y primeros planos | [MP4](demos/calibracion-6r/videos/01_trayectoria_4_vistas.mp4) |
+| Recogida y colocación | Seis vistas con isométricas, primeros planos y cámaras en la pinza | [MP4](demos/calibracion-6r/videos/02_pick_and_place_6_vistas.mp4) |
+| Superposición de trayectoria | Objetivo y ambas ejecuciones con gráfico de error | [MP4](demos/calibracion-6r/videos/03_superposicion_trayectoria.mp4) |
+| Comparativa de encuadres | Dos, cuatro y seis vistas y superposición en el mismo instante | [MP4](demos/calibracion-6r/videos/04_comparativa_de_encuadres.mp4) |
+
+[![Comparación de dos, cuatro y seis vistas y superposición](demos/calibracion-6r/videos/04_comparativa_de_encuadres.jpg)](demos/calibracion-6r/videos/04_comparativa_de_encuadres.jpg)
+
+[Guía para reproducir las demos](demos/calibracion-6r/README.md)
+
 ## Empezar
 
 Desde la raíz, en un entorno Python 3.10 o posterior con las dependencias de `pyproject.toml`:
