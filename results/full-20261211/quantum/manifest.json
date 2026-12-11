@@ -1,0 +1,1614 @@
+{
+  "run_id": "8b869c0d-c3e0-41c3-9fa2-60cc50523fd1",
+  "started_utc": "2026-12-11T16:46:15.402645+00:00",
+  "profile": "full",
+  "seeds": [
+    20261,
+    20262,
+    20263,
+    20264,
+    20265,
+    20266,
+    20267,
+    20268,
+    20269,
+    20270,
+    20271,
+    20272,
+    20273,
+    20274,
+    20275,
+    20276,
+    20277,
+    20278,
+    20279,
+    20280,
+    20281,
+    20282,
+    20283,
+    20284,
+    20285,
+    20286,
+    20287,
+    20288,
+    20289,
+    20290
+  ],
+  "severity": "L2",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "matplotlib": "3.6.3",
+    "qiskit": "2.2.3",
+    "qiskit-aer": "0.17.2",
+    "pennylane": null
+  },
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "logical_cpus": 16,
+  "system_ram_bytes": 16575750144,
+  "python": "3.12.3",
+  "executable": "/mnt/c/Users/User/Documents/ChatGPT/Robots calibration sandbox/.venv-quantum/bin/python",
+  "git_head": "735316eac90951994b890a5eab6f48291ef93ab6ff057db24770b771337c0ae2",
+  "source_sha256": {
+    "quantum/__init__.py": "4f9ed15a70eb3c9d5c4aaa5fd52d1c494dfd84aa00f9f9d5fa9febd3c32d07a3",
+    "quantum/__main__.py": "9e6c779bc956fb88554c8d740a1f376068e312fa125b44c6f038bd39e3733a3c",
+    "quantum/campaign.py": "a9b70e3e955e55713794012b32aceca22f68a84def5b54276170c036fe8fe38c",
+    "quantum/identification.py": "f56e69dc221e5ea5f3d6a551dadc58c091e3388ee3247f6adb2e009e4b806127",
+    "quantum/selection.py": "b5034ce219eb3bac99aab147274f18af17c2b3ff5cc18f31fb1c5c72d7ef0dec",
+    "quantum/solvers.py": "936b3f304fab2d10e9f499cc900147adcd31d029d8fc31d22b6176644a8e1503",
+    "quantum/summary.py": "c3f17c08653132657270aec54c61766144ec16a20d6b57cdd2ea1c7a9ed5c68c",
+    "simulation/__init__.py": "6d95939f75d7cdf24f4dbbbee46eee9f3bc2ed17436c24fe310bb7911fb837cd",
+    "simulation/__main__.py": "63961363744289c406f8f941262b40cee84175b817a1f7f0955990afd4d006ef",
+    "simulation/campaign.py": "e2ca29b4c62650d89f0af68fa454bfcd983ab060109a5be5612393700bee0d7b",
+    "simulation/datasets.py": "ddf0aaf306bcbf80d8a3adcd7507374c3020885f6f5d5863d48cabdf6da8facc",
+    "simulation/figures.py": "ef9e244aaecf36533796a1c485cccf12b594298cb8a94457c697d3ac1b610b81",
+    "simulation/kinematics.py": "a14490d4ca19eec4833579d5bbaa7d9d32083dbf4a89ce09ec06fd2dfeffb6a3",
+    "simulation/metrics.py": "b417e59abe5f76fdc9e5d3c70f641e3a71a3dd97e64c48773fab82de4f8b2f3b",
+    "simulation/model.py": "01ebbb45dba3452aa44a8d446ef51a1d5356125dda36c8452d93b7dc27ab9c7d",
+    "simulation/plant.py": "666a00470dae641c255afa8f467e18ce4e84c3e9fb98661259c6058ecafca8e1",
+    "simulation/sensitivity.py": "2bb151019d43b567ac9b1207fe81d603551b9bbe6e7e5054bcbabe7f0aa0017d",
+    "simulation/sensors.py": "3bfbad5eefbbe7707dfc4335c977c54a0a1deed23ad05ab6d9efc51c5e213235",
+    "simulation/trajectories.py": "109f1e5874d10af73629a2256df8d6051ffa6926c914472d4c50a9814c55d81c",
+    "simulation/validation.py": "6b3c6dc304357fe371d9d8fdd10867784d7364c2176d148a3b478e82c231e8e9"
+  },
+  "numerical_threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "datasets": [
+    {
+      "seed": 20261,
+      "generation_s": 1.056813375000047,
+      "observed_sha256": "d9be9d74a4723380917cca0104621349fd9e01ccce26838a41d05fd25ad1eee2",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 201,
+        "train": 405,
+        "validation": 199
+      },
+      "test_physical_sha256": "84b405c25f6927cdebe2961a6ee790bad5e38def784901ef62d174323c79ed83"
+    },
+    {
+      "seed": 20262,
+      "generation_s": 0.3873979470001814,
+      "observed_sha256": "6ff9827b5024278791832cb145a7ddaa98c049e994cf4d84ecdbe72693add0b2",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 193,
+        "train": 396,
+        "validation": 199
+      },
+      "test_physical_sha256": "f345d8f094a445dcfc0cab25d9c3a84f0afcd77043ee73e58aa3a5804e4de806"
+    },
+    {
+      "seed": 20263,
+      "generation_s": 0.26779748099988865,
+      "observed_sha256": "99f95218340218bd277c8a45f458e31d748001941745b09ff95b5545d37fbd37",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 200,
+        "train": 401,
+        "validation": 202
+      },
+      "test_physical_sha256": "22c0f990b33e05fe629b961baa81413088b814a3407788707c4d7aee1aadf067"
+    },
+    {
+      "seed": 20264,
+      "generation_s": 0.3251146029999745,
+      "observed_sha256": "c1420ef37dd796729a363d66c9f13150ea14441e12133334d6fc6131a8146cd7",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 201,
+        "train": 396,
+        "validation": 200
+      },
+      "test_physical_sha256": "7ce0f48104b2f31ff8b22092299b7d5b6a57eea8de8c77a85d649bad05a3e886"
+    },
+    {
+      "seed": 20265,
+      "generation_s": 0.32539659899998696,
+      "observed_sha256": "16f0c715f182bb9f0718c02e5e1ec41780c537a15cb89d616622e7abb46a0e1f",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 195,
+        "train": 401,
+        "validation": 200
+      },
+      "test_physical_sha256": "fcaa3c63812d7d98998e6b96aab2cc2f6996d696774f08191a64d89bfe24b580"
+    },
+    {
+      "seed": 20266,
+      "generation_s": 0.33157851399982974,
+      "observed_sha256": "16de1ad20e17b341741f0ccce171c3acd3c9ae168f6f7457e04e2cc5915e7921",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 196,
+        "train": 400,
+        "validation": 198
+      },
+      "test_physical_sha256": "954d18ce15285848682497de02b81d2aaeb48834088dd4a52896b0187f40c2e6"
+    },
+    {
+      "seed": 20267,
+      "generation_s": 0.30467568099993514,
+      "observed_sha256": "9031d4adeb0cad4153d0ad9fd549cee0f8e3aa003f4f37751ff9313aa8606e27",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 200,
+        "train": 404,
+        "validation": 200
+      },
+      "test_physical_sha256": "dce67e47f30ebb4c10057380230eb43f2f3fc457b8cf9785948ed00633ba2740"
+    },
+    {
+      "seed": 20268,
+      "generation_s": 0.45994832800010954,
+      "observed_sha256": "add115e381e766477dcdd4b8b6cd37d694fc3e2f76d2c98a51c2885170c10626",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 202,
+        "train": 406,
+        "validation": 197
+      },
+      "test_physical_sha256": "288cd79df9f50d750a9edf22c85af1f2443948200b4c8b600cd5ba876a445420"
+    },
+    {
+      "seed": 20269,
+      "generation_s": 0.33649735100016187,
+      "observed_sha256": "2e532e069678b03ad54867d19378fb9291bffbd5f1897ea2fa63580ebfc4e4f1",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 195,
+        "train": 400,
+        "validation": 201
+      },
+      "test_physical_sha256": "b97ee58235f14b368aee8f151653b753b1ededdd6792d108774124c032c3db04"
+    },
+    {
+      "seed": 20270,
+      "generation_s": 0.34762743100009175,
+      "observed_sha256": "95a6521d2a032d7970abc3f8fb5312af3db9f9c90d0e7f6a0df73d88650cfe7a",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 198,
+        "train": 407,
+        "validation": 199
+      },
+      "test_physical_sha256": "5fc3b30b108f35e396658dcbc4bc2ca009dace36977d8db91be2dbd24b5d3f64"
+    },
+    {
+      "seed": 20271,
+      "generation_s": 0.3471166480001102,
+      "observed_sha256": "d4949aae84f35830d3ea2f5a2d0f7596818f9d3aecdeaa0cb99f941df77b8141",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 201,
+        "train": 401,
+        "validation": 199
+      },
+      "test_physical_sha256": "b8d50075d05c525d6e6f5a2b6fe0ab0904062efdeb08435031106f4b22356d47"
+    },
+    {
+      "seed": 20272,
+      "generation_s": 0.3536641719999807,
+      "observed_sha256": "bc39a35693c98d341db8d3d1982724e6df2653b5882eb13a23dc313d62f55fd0",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 202,
+        "train": 399,
+        "validation": 199
+      },
+      "test_physical_sha256": "9edf015bfa6c5aa43e1124dbc40214ee151d33c10e4250c0a5a181ee6713be70"
+    },
+    {
+      "seed": 20273,
+      "generation_s": 0.33005583799990745,
+      "observed_sha256": "93acc885dc98ce4e24413ac6eedf27e3968469da25cd2fffbd76fe861b5a4ee2",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 198,
+        "train": 404,
+        "validation": 198
+      },
+      "test_physical_sha256": "d7e33aa670e8be18d0eeb0780ecc43f36cc8d50d68b8dfa593e63f4a2e143a24"
+    },
+    {
+      "seed": 20274,
+      "generation_s": 0.3039867269999377,
+      "observed_sha256": "a5d7c3c58044a5f01b43e86ed815a7340d2b59cdb299479fbe4efb8a1ccd73a2",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 201,
+        "train": 404,
+        "validation": 202
+      },
+      "test_physical_sha256": "bf081d6a4105e59daf1e0c7a3b0a0da43b0894bf883dc513c3773bab61580863"
+    },
+    {
+      "seed": 20275,
+      "generation_s": 0.35468023599992193,
+      "observed_sha256": "f74bf431300df16883c9c5fd56174935dfdbdead6a7e33cdbb1ed0764d8b677a",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 200,
+        "train": 393,
+        "validation": 203
+      },
+      "test_physical_sha256": "4dad7ccaf9189c1b26591b32509ff7e0fcbf88655476940a95c0a10c94e110d1"
+    },
+    {
+      "seed": 20276,
+      "generation_s": 0.28061571499983984,
+      "observed_sha256": "7af5af9741def4efceab408223d08dd08989f5e1a4da55b02aaa228b4919022f",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 198,
+        "train": 394,
+        "validation": 201
+      },
+      "test_physical_sha256": "87d6caa158460edf1185eeba930c064ec3835f25ffc9b0b1fc006355b56183eb"
+    },
+    {
+      "seed": 20277,
+      "generation_s": 0.30791726699999344,
+      "observed_sha256": "da6e868ad83a6da21ff94333544c18b6f64e617e761182eb303200de904c0444",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 201,
+        "train": 404,
+        "validation": 199
+      },
+      "test_physical_sha256": "caed585aaeb1136caf4a27619239a1663afe4e9501116e6ea873da7f8f1de263"
+    },
+    {
+      "seed": 20278,
+      "generation_s": 0.2999852059999739,
+      "observed_sha256": "e779974a467064dad288a48c50b08d862869426cc8d83981885b6be899c6a372",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 200,
+        "train": 402,
+        "validation": 203
+      },
+      "test_physical_sha256": "b50ef572285c3ffabb996a491e37cab7ea9e04502f3da0bc0293bd09458e106a"
+    },
+    {
+      "seed": 20279,
+      "generation_s": 0.49051051100013865,
+      "observed_sha256": "8bb75a0533c9fedba0eaddc359cf0a1edf7c470c11f308148d9a10d745c75956",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 202,
+        "train": 402,
+        "validation": 198
+      },
+      "test_physical_sha256": "3c4c9ddfed7ebad25db68c817cba733a23c6b6450ed8e69ca9a1e63429e1c336"
+    },
+    {
+      "seed": 20280,
+      "generation_s": 0.39689321599985306,
+      "observed_sha256": "b4a3819d2df4fad5a0a0c91c87a64efb4b43bddf13ea1ff9bf77b744c2160fec",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 196,
+        "train": 403,
+        "validation": 201
+      },
+      "test_physical_sha256": "1df2662f23ce0a59c75d5354dcde886d9f7128a950633be19e9e8411267e9962"
+    },
+    {
+      "seed": 20281,
+      "generation_s": 0.4353046199998971,
+      "observed_sha256": "1ae26a6f7cefeba97c7792fa7246e368a2c8651d5b29ae306f3e381bb941e440",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 203,
+        "train": 399,
+        "validation": 201
+      },
+      "test_physical_sha256": "3a238c579ac7607f88e8c0361a4dbcbf8db85b930b310edf38cae70b24400913"
+    },
+    {
+      "seed": 20282,
+      "generation_s": 0.31898273199999494,
+      "observed_sha256": "2e257ad90f40f0ad9ab24242ad5ede7b6c2bf96fa3cb5d91df74c8d4a5b8c08e",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 200,
+        "train": 396,
+        "validation": 204
+      },
+      "test_physical_sha256": "ec59b3280105572e569e03b3de7d7b89498e711a08cebab617ce6ce1601e360f"
+    },
+    {
+      "seed": 20283,
+      "generation_s": 0.2681236969999645,
+      "observed_sha256": "eb367d07db38b1a7d6e4132f65e68558b3575a1c43a39a40c77209287ecf4334",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 199,
+        "train": 399,
+        "validation": 202
+      },
+      "test_physical_sha256": "d4c77cedac059c4e61b53a05ed7637358029f6f3d388cd60d49c290145c48a71"
+    },
+    {
+      "seed": 20284,
+      "generation_s": 0.5699553130000368,
+      "observed_sha256": "657123ef4d574ca8967adb383ac6b4adf034944af8633b7373ae0ba152c90207",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 201,
+        "train": 404,
+        "validation": 202
+      },
+      "test_physical_sha256": "8c18a072f15fbfd3a896e0161ce133d59682624fc462c6d735bceb6fa1fe2e59"
+    },
+    {
+      "seed": 20285,
+      "generation_s": 0.41782252300004075,
+      "observed_sha256": "78cd5e998ffdce3aff9789c481d0800a432cbbb3ee58f11ba9b88eff79396a84",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 200,
+        "train": 394,
+        "validation": 198
+      },
+      "test_physical_sha256": "daeb797d0f41d61d11d722d88999a870c5bb413f107a2878ffce4809e045e254"
+    },
+    {
+      "seed": 20286,
+      "generation_s": 0.3000810349999483,
+      "observed_sha256": "6e0bb8dddae08a888f7310ba2ee36e7313afea89d62ee343ee463421e5618d8c",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 197,
+        "train": 397,
+        "validation": 199
+      },
+      "test_physical_sha256": "56c90dfad58604b0a01e5dc7b7817b5637b6550b3fcfd4753d3eb55c4d7db468"
+    },
+    {
+      "seed": 20287,
+      "generation_s": 0.336982209000098,
+      "observed_sha256": "d48e0ded429cf6ad94630b1d0a018f34c797002d891395c88a6f1f286f9159b9",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 202,
+        "train": 401,
+        "validation": 200
+      },
+      "test_physical_sha256": "b1fd409c22369b07abeaa0184495064d237d88616419c446a86192eadefe47a7"
+    },
+    {
+      "seed": 20288,
+      "generation_s": 0.40606221600000936,
+      "observed_sha256": "b7ad2c7023bf94e6dff0777dfb960a77b493203597d03e4b2bf33e1e4312f2d2",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 200,
+        "train": 400,
+        "validation": 201
+      },
+      "test_physical_sha256": "af765e55831fc5b65e05c1458c8001d6e4e8aa619b6805c5645f2158e7f6101f"
+    },
+    {
+      "seed": 20289,
+      "generation_s": 0.6247679509999671,
+      "observed_sha256": "d9ad58d0a3642322c75e971da6c4c5ab7f71f4a21cf10760653114f09de68692",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 204,
+        "train": 401,
+        "validation": 202
+      },
+      "test_physical_sha256": "376c901b3820dd8e0d074358fae8f1f3cc31b65b173babd4cc5687a49d608fd7"
+    },
+    {
+      "seed": 20290,
+      "generation_s": 0.4903224100000898,
+      "observed_sha256": "65931f1231248ce2436b8ac48cf3ec2d554522bef479851daf68afd088ccd786",
+      "groups": {
+        "test": [
+          "p3-cartesian_circle",
+          "p3-cartesian_line",
+          "p3-latin_hypercube",
+          "p3-point_to_point",
+          "p3-random",
+          "p3-repeated_approach",
+          "p3-reversal",
+          "p3-sinusoid"
+        ],
+        "train": [
+          "p0-cartesian_circle",
+          "p0-cartesian_line",
+          "p0-latin_hypercube",
+          "p0-point_to_point",
+          "p0-random",
+          "p0-repeated_approach",
+          "p0-reversal",
+          "p0-sinusoid",
+          "p1-cartesian_circle",
+          "p1-cartesian_line",
+          "p1-latin_hypercube",
+          "p1-point_to_point",
+          "p1-random",
+          "p1-repeated_approach",
+          "p1-reversal",
+          "p1-sinusoid"
+        ],
+        "validation": [
+          "p2-cartesian_circle",
+          "p2-cartesian_line",
+          "p2-latin_hypercube",
+          "p2-point_to_point",
+          "p2-random",
+          "p2-repeated_approach",
+          "p2-reversal",
+          "p2-sinusoid"
+        ]
+      },
+      "rows": {
+        "test": 200,
+        "train": 400,
+        "validation": 201
+      },
+      "test_physical_sha256": "dd5f552ec46a6fde2e988376554b24147be8cda29017184e67068e3981b9e865"
+    }
+  ],
+  "elapsed_s": 208.258592078,
+  "ended_utc": "2026-12-11T16:49:43.653148+00:00"
+}

@@ -45,3 +45,21 @@ Desde la raíz con `PYTHONPATH=src`, las campañas por módulo se ejecutaron med
 ## Cuestiones abiertas
 
 Se requiere metrología del robot físico para validar las magnitudes de las no idealidades y confirmar que las mejoras de exactitud se transfieren. Quedan para campañas posteriores los ensayos multihardware, el plazo real del controlador embebido y las extensiones del modelo dinámico. La ampliación de treinta semillas en la rama cuántica se gestiona por separado del piloto de cinco. Las dos opciones de pasantía y sus condiciones de validación están en el [informe de propuestas](reports/06_mitacs_research_proposal_options.md).
+
+## 11 de diciembre de 2026 · Publicación y ampliación
+
+GitHub recibió `019fac0` en `main`. Un clon independiente confirmó el mismo árbol de 149 archivos. En ese clon se verificaron las 43 huellas del índice de resultados y pasó la auditoría de los cinco robots. [Commit publicado](https://github.com/dryanguasr/robot-calibration-quantum-sandbox/commit/019fac0725fa291b4260d01ccde05591518643243bbe7037ec142e258d6ec2dc)
+
+La campaña ampliada usa las semillas L2 20261–20290. El simulador produjo 24.007 observaciones válidas en L2 y ejecutó cinco niveles por robot. Coincidieron las 30 huellas de observaciones y particiones de la campaña cuántica en Aer. [Datos, tablas y huellas](results/full-20261211/index.md)
+
+El ajuste de seis offsets obtuvo rango seis en los 30 robots. Soft-L1 redujo el RMSE de predicción de 4,730 a 2,886 mm. Al ejecutar trayectorias completas, redujo el RMSE de 4,847 a 3,224 mm en régimen asentado y de 36,068 a 35,568 mm en movimiento. Los intervalos percentiles del 95 % para la mejora media pareada fueron de 1,38 a 2,33 mm en predicción, de 1,22 a 2,08 mm en compensación asentada y de 0,36 a 0,65 mm en compensación dinámica. La magnitud relativamente pequeña de la mejora dinámica orienta el siguiente ensayo hacia retardo, holgura y seguimiento.
+
+En la ampliación QAOA de selección de poses, el mejor de 128 sorteos factibles halló el mínimo del QUBO en 45 de 90 instancias y QAOA en 18 de 90. Greedy e intercambio local hallaron el máximo de logdet en las 90 instancias. Los intervalos del contraste de RMSE entre QAOA y el diseño D-óptimo incluyen cero con 3, 5 y 7 mediciones. Este perfil usa diez candidatas por robot y circuitos con profundidad 1 para el contraste principal. [Comparación A2](results/full-20261211/quantum/comparacion_a2.md)
+
+El perfil completo de seguridad realizó 19.200 ensayos de primitivas con ocho algoritmos en OpenSSL 3.5.7. Se obtuvieron 120 aceptaciones y 900 rechazos esperados de artefactos. Finalizaron las 720 sesiones de loopback, incluidas 240 por grupo TLS. La mediana del handshake fue de 1,266 ms con X25519 y 1,622 ms con X25519MLKEM768. La autenticación del servidor fue Ed25519 en ambos casos.
+
+El ensayo integrado de 30 robots y dos enlaces completó 180 replays a 100 Hz. Aceptó 120 renovaciones y rechazó 480 actualizaciones inválidas. A igual enlace, las dos firmas conservaron igual RMSE de trayectoria en las 60 comparaciones. El RMSE medio cuasiestático en la trayectoria circular reservada fue de 3,849 mm nominal, 1,806 mm calibrado y 8,497 mm al aplicar en simulación aparte el offset alterado. Hubo 21 plazos de despacho incumplidos de 27.000, repartidos en 14 en la referencia sin actualizaciones, uno bajo Ed25519 y seis bajo ML-DSA-65. Los tiempos corresponden al planificador de Windows y las consignas se propagan por un enlace simulado. La auditoría conjunta aprobó los 30 robots. [Instrucciones de reproducción](results/full-20261211/reproduccion.md) · [Auditoría](results/full-20261211/audit.json)
+
+La ablación dinámica comprobó que el replay base reproduce el ajuste archivado. Con soft-L1 fijo, el RMSE de 35,568 mm bajó a 33,633 mm al desactivar solamente el retardo de la orden y a 34,414 mm al desactivar solamente la holgura. Los cambios se midieron en experimentos separados. [Metodología y mediciones](results/full-20261211/ablacion_dinamica/resultado.md)
+
+La validación física quedó preparada con un protocolo para medir la incertidumbre, identificar marcos, repetir aproximaciones en ambos sentidos y reservar trayectorias de prueba. Ejecutarlo requiere acceso al manipulador y a un instrumento independiente capaz de medir su pose. [Protocolo de adquisición](docs/physical_validation.md)

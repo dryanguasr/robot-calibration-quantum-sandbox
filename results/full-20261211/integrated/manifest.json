@@ -1,0 +1,78 @@
+{
+  "profile": "full",
+  "seeds": [
+    20261,
+    20262,
+    20263,
+    20264,
+    20265,
+    20266,
+    20267,
+    20268,
+    20269,
+    20270,
+    20271,
+    20272,
+    20273,
+    20274,
+    20275,
+    20276,
+    20277,
+    20278,
+    20279,
+    20280,
+    20281,
+    20282,
+    20283,
+    20284,
+    20285,
+    20286,
+    20287,
+    20288,
+    20289,
+    20290
+  ],
+  "start_utc": "2026-12-11T16:57:31.389182+00:00",
+  "elapsed_s": 285.81862730000285,
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpus": 16,
+  "numpy": "2.5.0",
+  "openssl": "OpenSSL 3.5.7 9 Jun 2026",
+  "git_base": "019fac0725fa291b4260d01ccde05591518643243bbe7037ec142e258d6ec2dc",
+  "configs": [
+    {
+      "link": "local",
+      "packet_bytes": 96,
+      "bandwidth_kbps": 10000,
+      "latency_ms": 0.2,
+      "jitter_ms": 0.1,
+      "ticks": 150,
+      "control_hz": 100.0,
+      "telemetry_hz": 25.0
+    },
+    {
+      "link": "limited",
+      "packet_bytes": 1024,
+      "bandwidth_kbps": 512,
+      "latency_ms": 3,
+      "jitter_ms": 1,
+      "ticks": 150,
+      "control_hz": 100.0,
+      "telemetry_hz": 25.0
+    }
+  ],
+  "source_sha256": {
+    "__init__.py": "d8b8f45e21b28744a3b65eb0962eb9ce5b3fe06a165b4907cd6ca68dbc5f582b",
+    "__main__.py": "8543a870c20fd49b88c3a152f9735c60b240d316b92c87701985ba18b904b34d",
+    "figure.py": "7f503815c1e06dec35cd1e62a38dbbeba4e98be90ccc0fb0efca9924ac8e72b0",
+    "protection.py": "f5bdad8c6cae09019f27ad76e6f035f0a87615482538e599cb2dbb4a8d73f9c0",
+    "scenario.py": "345f014fd80a835e6d250137a24b739e9965dfe9f292dedc39c285132dc786ee",
+    "timing.py": "6f21263f2abfaa6b79bc7dfb77815121ae2709139839c61e04a1b4dbe4d46138"
+  },
+  "calibration_input_sha256": {
+    "offsets.json": "24349f33d498e968ad714f4e3f99224dd2cb6d6124a82d51b0d01b8ba597db07",
+    "runs.json": "fe116c11178ebd903cc72ab546e708ead375990591a65c5a1a3ac34f7ab07e2a"
+  }
+}

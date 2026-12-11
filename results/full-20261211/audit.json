@@ -1,0 +1,310 @@
+{
+  "passed": true,
+  "same_seeds": true,
+  "integrated_calibration_inputs": {
+    "offsets.json": true,
+    "runs.json": true
+  },
+  "robots": [
+    {
+      "seed": 20261,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20262,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20263,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20264,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20265,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20266,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20267,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20268,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20269,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20270,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20271,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20272,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20273,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20274,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20275,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20276,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20277,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20278,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20279,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20280,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20281,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20282,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20283,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20284,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20285,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20286,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20287,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20288,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20289,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20290,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    }
+  ]
+}

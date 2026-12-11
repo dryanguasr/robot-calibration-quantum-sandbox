@@ -1,0 +1,338 @@
+{
+  "started_utc": "2026-12-11T16:55:24.401038+00:00",
+  "elapsed_s": 40.13950177200013,
+  "git_base": "019fac0725fa291b4260d01ccde05591518643243bbe7037ec142e258d6ec2dc",
+  "source_sha256": {
+    "design.py": "3fdeeabb0a39b579ee3eec4c8f6c23df1f4bf48afb63006f9ffa469c1d7c0cfa",
+    "model.py": "2b4f54f80bec38bef3263a585a807af4bdd3a8e6fe666e2a4399db89a1d6a5e1",
+    "pilot_data.py": "3ea66622ddb1f6911a23f3ed738b83607deba5e31f8ce4e3cd392648aeedaf9e",
+    "replay.py": "4ecce0123b50890581ae6c0c08521091e9ddca80b52eec903eb9c3a2c9ef1014",
+    "__init__.py": "5c31a8e0bc967d5371190dba617113b748e75e283d035e2e1d269c41b8044633",
+    "__main__.py": "884a9bab5168aff1a6809f034ef370e328fa5ce4ace61e495083a0720be7c9f5"
+  },
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "processor": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "visible_cpus": 16,
+  "process_peak_rss_bytes": 122163200,
+  "ram_bytes": 16575750144,
+  "profile": "full",
+  "seeds": [
+    20261,
+    20262,
+    20263,
+    20264,
+    20265,
+    20266,
+    20267,
+    20268,
+    20269,
+    20270,
+    20271,
+    20272,
+    20273,
+    20274,
+    20275,
+    20276,
+    20277,
+    20278,
+    20279,
+    20280,
+    20281,
+    20282,
+    20283,
+    20284,
+    20285,
+    20286,
+    20287,
+    20288,
+    20289,
+    20290
+  ],
+  "position_scale_m": 0.001,
+  "angle_scale_rad": 0.004363323129985824,
+  "trf_limit_rad": 0.13962634015954636,
+  "selection": "fixed_soft_l1",
+  "dataset_source": {
+    "kind": "archived_simulation",
+    "simulation_dir": "runs/full-20261211/simulation",
+    "run_id": "f8e0be5462e549a6bdf5e02eec7e4873",
+    "manifest_sha256": "6620eb53eed8ef4e1958178aa323c57e065c284f074416b63500ac6cb66dc0ab",
+    "datasets": [
+      {
+        "seed": 20261,
+        "profile": "L2",
+        "samples": 805,
+        "sha256": {
+          "datasets/20261/observed.npz": "b478adf320a2c2e7a9fdff9eb73e1637624629e826d29a6ec4bb619fec65e0d9",
+          "datasets/20261/evaluation/truth.npz": "a25b88719ab0bd4bd223540fab1b91e89268ddaf4e3698fd85bbd286ffb2bbbd"
+        }
+      },
+      {
+        "seed": 20262,
+        "profile": "L2",
+        "samples": 788,
+        "sha256": {
+          "datasets/20262/observed.npz": "bf5028a4f09a4989c2998b225e3d7a0125e072575a845beb7d6c4f7d19a5a99b",
+          "datasets/20262/evaluation/truth.npz": "00a098c6a978e549f6d00c2679877f48345f281b6eaf806a5a003b3f0a8505c9"
+        }
+      },
+      {
+        "seed": 20263,
+        "profile": "L2",
+        "samples": 803,
+        "sha256": {
+          "datasets/20263/observed.npz": "5be1a04490b60233156b6501db70c09c43e07cd71d4831c0155072f74c3201eb",
+          "datasets/20263/evaluation/truth.npz": "46af4a19d615d3c856d578bee9e6d893ac9c029559f45c2e0969fce7142e6142"
+        }
+      },
+      {
+        "seed": 20264,
+        "profile": "L2",
+        "samples": 797,
+        "sha256": {
+          "datasets/20264/observed.npz": "97ff2b7d5b4546be68056093777b85d7410cfe1007d4a195c6c89f75db509e80",
+          "datasets/20264/evaluation/truth.npz": "c05b23ee0af6e0ff63734916e55c1f7f3871fcbeb27bbcd5e1e8d07214a9d447"
+        }
+      },
+      {
+        "seed": 20265,
+        "profile": "L2",
+        "samples": 796,
+        "sha256": {
+          "datasets/20265/observed.npz": "f67a2a1b820f49f3517a3ea8234c129a67c2cd25a7457fe2ef2521f4581ed2cd",
+          "datasets/20265/evaluation/truth.npz": "c42f640a4d909a3c9d3af1eada7350624eac16a1ff3111dc6af50a123b61cb39"
+        }
+      },
+      {
+        "seed": 20266,
+        "profile": "L2",
+        "samples": 794,
+        "sha256": {
+          "datasets/20266/observed.npz": "7840e2a08f9355d5c5cb6eca923b8e7323964cf94d1bea34a543bac94504779c",
+          "datasets/20266/evaluation/truth.npz": "1a56aec04ddac29590d88f02be101f758d486ea58fe5c60248e750e44ca888b1"
+        }
+      },
+      {
+        "seed": 20267,
+        "profile": "L2",
+        "samples": 804,
+        "sha256": {
+          "datasets/20267/observed.npz": "94b53730252a88bf78fd1492c2461f66167c1221196328b0a14d7d56f435f356",
+          "datasets/20267/evaluation/truth.npz": "ac6a93b1fcdd71ae0eed540fb72035117868b5effca24f2161229d1efdfaf9fd"
+        }
+      },
+      {
+        "seed": 20268,
+        "profile": "L2",
+        "samples": 805,
+        "sha256": {
+          "datasets/20268/observed.npz": "f7fb8f452f6ec792118cea703d3fea8cacfadfdc55a04c3f007f722ffbd4b00f",
+          "datasets/20268/evaluation/truth.npz": "2ab97231d26a54aa6215458fb14a22907c61536f17da942a0d381a8b874d899c"
+        }
+      },
+      {
+        "seed": 20269,
+        "profile": "L2",
+        "samples": 796,
+        "sha256": {
+          "datasets/20269/observed.npz": "b06c439824a30574c9cc49f18c859c4d6fc4ce05ba263369c5d1227231704325",
+          "datasets/20269/evaluation/truth.npz": "f9817bb24f826a5e407ad5787c6e70d1f26ed9497d53c56abe5a7bb3cefa8dc9"
+        }
+      },
+      {
+        "seed": 20270,
+        "profile": "L2",
+        "samples": 804,
+        "sha256": {
+          "datasets/20270/observed.npz": "4f08d5d044f8d099bcb75f7f8d4e9d5291269934e250c5b9634d4c60eefb20db",
+          "datasets/20270/evaluation/truth.npz": "7de89963f802d12129bd8423c90cacc1e89e036a8a280845f97077c1fe2fd04c"
+        }
+      },
+      {
+        "seed": 20271,
+        "profile": "L2",
+        "samples": 801,
+        "sha256": {
+          "datasets/20271/observed.npz": "62edeb37d7a3bf2a56329acc7e88265ed6ff9722dd2d9906fd5e4604bdf26eef",
+          "datasets/20271/evaluation/truth.npz": "6c38778ea56f61df9f013a34adcb6cf648733f9cc8a9718c5ae17e9f41479312"
+        }
+      },
+      {
+        "seed": 20272,
+        "profile": "L2",
+        "samples": 800,
+        "sha256": {
+          "datasets/20272/observed.npz": "0ced053781131e3aacbae30edadacd003c61d50b522b576677ee90317945cc5a",
+          "datasets/20272/evaluation/truth.npz": "1662b3019c7b5bc0394cf9a66ccaf98dde181bf9881856a02463eac575e6b33f"
+        }
+      },
+      {
+        "seed": 20273,
+        "profile": "L2",
+        "samples": 800,
+        "sha256": {
+          "datasets/20273/observed.npz": "ce44cb96ddb9258cfabaec2409948858414622b0e8ec50912cef5fa18c8494f0",
+          "datasets/20273/evaluation/truth.npz": "6227dc66ff26b84463ad97b4b51d829b06f3d287cc96fb74177e962cae1d3613"
+        }
+      },
+      {
+        "seed": 20274,
+        "profile": "L2",
+        "samples": 807,
+        "sha256": {
+          "datasets/20274/observed.npz": "4cdac4799b2e01acc9b3b3ede5d4e968f22a78bdb740ea756d93fb2ffeba0449",
+          "datasets/20274/evaluation/truth.npz": "01576f5205234d9f30f2d82a3f3f1aa9bd10747f8b520d0be4cb88a1570b53f5"
+        }
+      },
+      {
+        "seed": 20275,
+        "profile": "L2",
+        "samples": 796,
+        "sha256": {
+          "datasets/20275/observed.npz": "dedf43bfb28aa777c5ae48420381bb4390c4573e6d331f6e45c94a679f9c2802",
+          "datasets/20275/evaluation/truth.npz": "d9beb6ad9c5c1c4da20340c2b2f429ecc81ea8bd9c5334a90e88ac34a2bdce18"
+        }
+      },
+      {
+        "seed": 20276,
+        "profile": "L2",
+        "samples": 793,
+        "sha256": {
+          "datasets/20276/observed.npz": "8cb4bb10213f1fdf9855624eabf1c40b044385473f1461081c362d32bd591e76",
+          "datasets/20276/evaluation/truth.npz": "e7c1f2a2c0a7f5914b00f79fcc8be48726f07cec8f35797a20659d4f51a46673"
+        }
+      },
+      {
+        "seed": 20277,
+        "profile": "L2",
+        "samples": 804,
+        "sha256": {
+          "datasets/20277/observed.npz": "d7de866c3fe685930b266e26c546e1270f64ec782d7c55d785ae3824f09ccec5",
+          "datasets/20277/evaluation/truth.npz": "53ac1b54ff9234d5faaef2066eacd4d4dcf03c2caa8a98357a6b1e98e020fac9"
+        }
+      },
+      {
+        "seed": 20278,
+        "profile": "L2",
+        "samples": 805,
+        "sha256": {
+          "datasets/20278/observed.npz": "1d22481b1d9472249f6de30b04800a1f2f5bd62be06bbe8bc2101424e586a850",
+          "datasets/20278/evaluation/truth.npz": "d28c95f2386d59e532c35eaa1845d2a10601c5f5a8f05dbfc65f2f932576b99c"
+        }
+      },
+      {
+        "seed": 20279,
+        "profile": "L2",
+        "samples": 802,
+        "sha256": {
+          "datasets/20279/observed.npz": "d7b5e7f6988f42f8c80aac1268421b103f18ceacd1e6909363b34be4879f6117",
+          "datasets/20279/evaluation/truth.npz": "9728b198fe5a5bd2b8d1216749408cdd51ec62c014a4ecc6710b4760baaa012a"
+        }
+      },
+      {
+        "seed": 20280,
+        "profile": "L2",
+        "samples": 800,
+        "sha256": {
+          "datasets/20280/observed.npz": "b20c074b40d6c8b25076e8c66b913211dd0b5780dbc786417084cefd36554bdc",
+          "datasets/20280/evaluation/truth.npz": "58906ea11c9253a94da9486e8189723c357fb6a8c85b2c8d17c781c6f2236c84"
+        }
+      },
+      {
+        "seed": 20281,
+        "profile": "L2",
+        "samples": 803,
+        "sha256": {
+          "datasets/20281/observed.npz": "e45f66cbb92a84758766184f514f57e511bf26d424dda715cb7c71ec6050605b",
+          "datasets/20281/evaluation/truth.npz": "280363b77fe179ba8c01c55bfb1cc62eb55e9bcbf7e1636fff87660926278e27"
+        }
+      },
+      {
+        "seed": 20282,
+        "profile": "L2",
+        "samples": 800,
+        "sha256": {
+          "datasets/20282/observed.npz": "92b78b9bea32b99d30b362a65276f59c96cca40db0eb761025fde18f41cc0752",
+          "datasets/20282/evaluation/truth.npz": "8cc68a7a9c6057b3d8fa0b3e1ece7bd45fa1f3f3393a970eb5fea73e59184d99"
+        }
+      },
+      {
+        "seed": 20283,
+        "profile": "L2",
+        "samples": 800,
+        "sha256": {
+          "datasets/20283/observed.npz": "703c8eef51843ccafc7c2ea60c89acdc7192b3411e90d47fda3210253b900314",
+          "datasets/20283/evaluation/truth.npz": "f0940b699636ebcbc8c80b00357944631ab8dfb4bf10eae7781b945585cbff79"
+        }
+      },
+      {
+        "seed": 20284,
+        "profile": "L2",
+        "samples": 807,
+        "sha256": {
+          "datasets/20284/observed.npz": "d1cd8ed516755ea102aaf047e3ce17490682eedf581f4e7d45f34c88ce4b9f3e",
+          "datasets/20284/evaluation/truth.npz": "203eb3ac863b02540c9750f63e361d616fc2c80b662ade64ce95e6077fa15bb4"
+        }
+      },
+      {
+        "seed": 20285,
+        "profile": "L2",
+        "samples": 792,
+        "sha256": {
+          "datasets/20285/observed.npz": "e45a5a44a184fa0fcf75a95a369b8e55594584010a6ecdb0715ac32608aea9e2",
+          "datasets/20285/evaluation/truth.npz": "de4e0dbad75b89c1d393e062776572e0018a2729f43bd41e6ee419edf9e270fb"
+        }
+      },
+      {
+        "seed": 20286,
+        "profile": "L2",
+        "samples": 793,
+        "sha256": {
+          "datasets/20286/observed.npz": "4991459baef3f42107860804c920e74ed42055f7d7787a6a6153f97dea43a9be",
+          "datasets/20286/evaluation/truth.npz": "d0c8e8a72fb8e06344ec78f19d37b65da47f4f00fa270f6b39c5b9885de2398e"
+        }
+      },
+      {
+        "seed": 20287,
+        "profile": "L2",
+        "samples": 803,
+        "sha256": {
+          "datasets/20287/observed.npz": "d56454cd7684b815ba1fd871556e258be73da1a527fb489d30a2a60c478f9f41",
+          "datasets/20287/evaluation/truth.npz": "61e7a135368e12d9f4abc452d97fb0013ae802fad3bf5e45d8c76b28f2ab29e5"
+        }
+      },
+      {
+        "seed": 20288,
+        "profile": "L2",
+        "samples": 801,
+        "sha256": {
+          "datasets/20288/observed.npz": "775a54bfe5eb6f1c6b4782015fc88308599a2e59e5a44fd8bb80217ad7d15042",
+          "datasets/20288/evaluation/truth.npz": "463f5432fbeb22aac7851e24e992f0b4417f1b31b34c0b9a3e4addb042d4e3c7"
+        }
+      },
+      {
+        "seed": 20289,
+        "profile": "L2",
+        "samples": 807,
+        "sha256": {
+          "datasets/20289/observed.npz": "945e9857e2d09a23af59af9c911c0726a923efea6600737073656cc281e04939",
+          "datasets/20289/evaluation/truth.npz": "c3415711ff16ab6bd1786fc9fa22f927ae95f7679092efc6ad28e4caad4cc750"
+        }
+      },
+      {
+        "seed": 20290,
+        "profile": "L2",
+        "samples": 801,
+        "sha256": {
+          "datasets/20290/observed.npz": "db24229639a3bb71e47b628c0f63b2c09fc61f75ac0ff976ae63b938cad70e04",
+          "datasets/20290/evaluation/truth.npz": "f39e5dcb096444960f3fc2394ad0dc800f0e95c66eb3cbd3eb6e70d26cb860c0"
+        }
+      }
+    ]
+  },
+  "prediction": "all_valid_test_observations",
+  "compensation": "complete_test_trajectories_original_mode_cadence_payload"
+}

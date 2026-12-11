@@ -1,0 +1,15 @@
+{
+  "seed": 20261,
+  "passed": true,
+  "checks": {
+    "ideal_fk_max_abs": 0.0,
+    "ideal_motor_max_rad": 0.0,
+    "ideal_enc_max_rad": 0.0,
+    "ideal_metrology_max_abs": 0.0,
+    "jacobian_max_abs": 5.845614964306023e-11,
+    "ik_pose_max_abs": 2.220446049250313e-16,
+    "reversal_output_difference_rad": 0.018890788117804508,
+    "severe_response_finite": true,
+    "realization_repeatable": true
+  }
+}

@@ -44,7 +44,7 @@ Los circuitos de referencia se ejecutaron con Qiskit 2.2.3 y Qiskit Aer 0.17.2 e
 ## Leer el proyecto
 
 - [Plan y responsabilidades](PLAN.md) y [registro de hitos y pruebas](PROGRESS.md).
-- [Resultados por módulo](results/index.md) y [evaluación comparativa](reports/05_integrated_comparative_assessment.md).
+- [Piloto de cinco robots](results/index.md), [campaña de treinta robots y ablación dinámica](results/full-20261211/index.md) y [evaluación comparativa](reports/05_integrated_comparative_assessment.md).
 - [Resumen para supervisores](reports/resumen_ejecutivo.md), [alternativas de pasantía](reports/06_mitacs_research_proposal_options.md) y [guía para estudiantes](reports/07_student_learning_guide.md).
 - [Referencias científicas y estándares](docs/referencias.md). El código utiliza la [licencia MIT del repositorio](LICENSE).
 

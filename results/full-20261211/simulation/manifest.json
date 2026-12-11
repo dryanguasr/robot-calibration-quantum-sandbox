@@ -1,0 +1,1060 @@
+{
+  "run_id": "f8e0be5462e549a6bdf5e02eec7e4873",
+  "started_utc": "2026-12-11T16:54:23.824570+00:00",
+  "profile": "full",
+  "seeds": [
+    20261,
+    20262,
+    20263,
+    20264,
+    20265,
+    20266,
+    20267,
+    20268,
+    20269,
+    20270,
+    20271,
+    20272,
+    20273,
+    20274,
+    20275,
+    20276,
+    20277,
+    20278,
+    20279,
+    20280,
+    20281,
+    20282,
+    20283,
+    20284,
+    20285,
+    20286,
+    20287,
+    20288,
+    20289,
+    20290
+  ],
+  "environment": {
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "ram_bytes": 16575750144,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.6.3",
+      "pytest": "7.4.4",
+      "cryptography": "41.0.7"
+    },
+    "commit": "019fac0725fa291b4260d01ccde05591518643243bbe7037ec142e258d6ec2dc",
+    "working_tree_dirty": true
+  },
+  "module_sha256": {
+    "__init__.py": "6d95939f75d7cdf24f4dbbbee46eee9f3bc2ed17436c24fe310bb7911fb837cd",
+    "__main__.py": "63961363744289c406f8f941262b40cee84175b817a1f7f0955990afd4d006ef",
+    "campaign.py": "e2ca29b4c62650d89f0af68fa454bfcd983ab060109a5be5612393700bee0d7b",
+    "datasets.py": "ddf0aaf306bcbf80d8a3adcd7507374c3020885f6f5d5863d48cabdf6da8facc",
+    "figures.py": "ef9e244aaecf36533796a1c485cccf12b594298cb8a94457c697d3ac1b610b81",
+    "kinematics.py": "a14490d4ca19eec4833579d5bbaa7d9d32083dbf4a89ce09ec06fd2dfeffb6a3",
+    "metrics.py": "b417e59abe5f76fdc9e5d3c70f641e3a71a3dd97e64c48773fab82de4f8b2f3b",
+    "model.py": "01ebbb45dba3452aa44a8d446ef51a1d5356125dda36c8452d93b7dc27ab9c7d",
+    "plant.py": "666a00470dae641c255afa8f467e18ce4e84c3e9fb98661259c6058ecafca8e1",
+    "sensitivity.py": "2bb151019d43b567ac9b1207fe81d603551b9bbe6e7e5054bcbabe7f0aa0017d",
+    "sensors.py": "3bfbad5eefbbe7707dfc4335c977c54a0a1deed23ad05ab6d9efc51c5e213235",
+    "trajectories.py": "109f1e5874d10af73629a2256df8d6051ffa6926c914472d4c50a9814c55d81c",
+    "validation.py": "6b3c6dc304357fe371d9d8fdd10867784d7364c2176d148a3b478e82c231e8e9"
+  },
+  "configuration": {
+    "design_seed": 41731,
+    "scenarios": {
+      "L0": {
+        "geometry": 0,
+        "transmission": 0,
+        "encoder": 0,
+        "metrology": 0
+      },
+      "L1": {
+        "geometry": 0.4,
+        "transmission": 0,
+        "encoder": 0.35,
+        "metrology": 0.35
+      },
+      "L2": {
+        "geometry": 1,
+        "transmission": 1,
+        "encoder": 1,
+        "metrology": 1
+      },
+      "L3": {
+        "geometry": 2,
+        "transmission": 2,
+        "encoder": 2,
+        "metrology": 2
+      },
+      "L4": {
+        "geometry": 4,
+        "transmission": 4,
+        "encoder": 4,
+        "metrology": 4
+      }
+    },
+    "nominal_geometry": {
+      "a": [
+        0.0,
+        0.24,
+        0.19,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "d": [
+        0.23,
+        0.0,
+        0.0,
+        0.04,
+        0.0,
+        0.05
+      ],
+      "alpha": [
+        1.5707963267948966,
+        0.0,
+        1.5707963267948966,
+        -1.5707963267948966,
+        1.5707963267948966,
+        0.0
+      ],
+      "offset": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "tool": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.03
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "joint_limits_rad": [
+      [
+        -2.9670597283903604,
+        2.9670597283903604
+      ],
+      [
+        -1.9198621771937625,
+        1.9198621771937625
+      ],
+      [
+        -2.443460952792061,
+        2.443460952792061
+      ],
+      [
+        -2.9670597283903604,
+        2.9670597283903604
+      ],
+      [
+        -1.9198621771937625,
+        1.9198621771937625
+      ],
+      [
+        -3.0543261909900767,
+        3.0543261909900767
+      ]
+    ],
+    "geometry_noise": {
+      "a": 0.0007,
+      "d": 0.0005,
+      "alpha": 0.0015,
+      "offset": 0.004,
+      "base_translation": 0.0006,
+      "base_rotation": 0.0015,
+      "tool_translation": 0.0008,
+      "tool_rotation": 0.002
+    },
+    "plant_config": {
+      "backlash_rad": 0.006,
+      "deadband_rad": 0.00025,
+      "deadband_asymmetry_rad": 0.00015,
+      "hysteresis_rad": 0.0009,
+      "hysteresis_travel_rad": 0.08,
+      "gear_error": 0.0012,
+      "coupling_rad": 0.0008,
+      "compliance_rad_per_nm": 0.0018,
+      "thermal_rad_per_k": 0.00045,
+      "ambient_k": 293.15,
+      "heating_k_per_s": 0.2,
+      "cooling_time_s": 55.0,
+      "servo_bandwidth_rad_s": 20.0,
+      "damping_ratio": 0.9,
+      "integral_rate_per_s": 1.5,
+      "drive_delay_s": 0.007,
+      "feedback_delay_s": 0.002,
+      "coulomb_nm": 0.035,
+      "breakaway_excess_nm": 0.025,
+      "viscous_nm_s_per_rad": 0.01,
+      "stribeck_speed_rad_s": 0.035,
+      "gravity_residual": 0.05,
+      "disturbance_nm": 0.008,
+      "speed_limit_rad_s": 3.0,
+      "effort_limit_nm": 6.0,
+      "signal_limit": 1.0,
+      "integration_step_s": 0.004
+    },
+    "encoder_config": {
+      "mounting": "motor",
+      "counts_per_revolution": 16384,
+      "bias_std": 0.0005,
+      "scale_std": 0.00015,
+      "periodic_amplitude": 0.00018,
+      "periodic_harmonic": 4,
+      "drift_std_per_s": 2e-06,
+      "white_std": 0.00014,
+      "correlated_std": 0.0001,
+      "correlation_time_s": 0.15,
+      "missed_pulse_probability": 2e-05,
+      "spurious_rate_hz": 0.02,
+      "dropout_probability": 0.006,
+      "freeze_probability": 0.003,
+      "freeze_samples": 2,
+      "latency_s": 0.0,
+      "jitter_s": 0.0,
+      "outlier_probability": 0.002,
+      "outlier_std": 0.015
+    },
+    "dynamic_encoder_latency_s": 0.005,
+    "dynamic_encoder_jitter_s": 0.0015,
+    "bootstrap_resamples": 5000,
+    "bootstrap_seed": 20261,
+    "metrology_config": {
+      "position_only": false,
+      "base_from_tracker": [
+        [
+          0.8,
+          -0.6,
+          0.0,
+          0.48
+        ],
+        [
+          0.6,
+          0.8,
+          0.0,
+          -0.42
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.58
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "noise_std": [
+        0.00015,
+        0.0002,
+        0.00045,
+        0.0006,
+        0.00075,
+        0.0012
+      ],
+      "covariance": null,
+      "bias_std": [
+        8e-05,
+        0.0001,
+        0.00018,
+        0.00025,
+        0.00025,
+        0.0004
+      ],
+      "position_resolution_m": 0.0,
+      "rotation_resolution_rad": 0.0,
+      "dropout_probability": 0.008,
+      "occlusion_box": null,
+      "outlier_probability": 0.003,
+      "outlier_std": [
+        0.004,
+        0.004,
+        0.008,
+        0.008,
+        0.008,
+        0.012
+      ]
+    },
+    "trajectories": [
+      {
+        "group": "p0-random",
+        "split": "train",
+        "family": "random",
+        "dt_s": 1.0,
+        "load_kg": 0.3,
+        "dynamic": false,
+        "n": 24
+      },
+      {
+        "group": "p0-latin_hypercube",
+        "split": "train",
+        "family": "latin_hypercube",
+        "dt_s": 1.0,
+        "load_kg": 0.308,
+        "dynamic": false,
+        "n": 24
+      },
+      {
+        "group": "p0-point_to_point",
+        "split": "train",
+        "family": "point_to_point",
+        "dt_s": 0.08,
+        "load_kg": 0.316,
+        "dynamic": true,
+        "n": 32
+      },
+      {
+        "group": "p0-sinusoid",
+        "split": "train",
+        "family": "sinusoid",
+        "dt_s": 0.08,
+        "load_kg": 0.324,
+        "dynamic": true,
+        "n": 32
+      },
+      {
+        "group": "p0-reversal",
+        "split": "train",
+        "family": "reversal",
+        "dt_s": 1.0,
+        "load_kg": 0.33199999999999996,
+        "dynamic": false,
+        "n": 32
+      },
+      {
+        "group": "p0-repeated_approach",
+        "split": "train",
+        "family": "repeated_approach",
+        "dt_s": 1.0,
+        "load_kg": 0.33999999999999997,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p0-cartesian_line",
+        "split": "train",
+        "family": "cartesian_line",
+        "dt_s": 1.0,
+        "load_kg": 0.348,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p0-cartesian_circle",
+        "split": "train",
+        "family": "cartesian_circle",
+        "dt_s": 1.0,
+        "load_kg": 0.356,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p1-random",
+        "split": "train",
+        "family": "random",
+        "dt_s": 0.85,
+        "load_kg": 0.53,
+        "dynamic": false,
+        "n": 24
+      },
+      {
+        "group": "p1-latin_hypercube",
+        "split": "train",
+        "family": "latin_hypercube",
+        "dt_s": 0.85,
+        "load_kg": 0.538,
+        "dynamic": false,
+        "n": 24
+      },
+      {
+        "group": "p1-point_to_point",
+        "split": "train",
+        "family": "point_to_point",
+        "dt_s": 0.06,
+        "load_kg": 0.546,
+        "dynamic": true,
+        "n": 32
+      },
+      {
+        "group": "p1-sinusoid",
+        "split": "train",
+        "family": "sinusoid",
+        "dt_s": 0.06,
+        "load_kg": 0.554,
+        "dynamic": true,
+        "n": 32
+      },
+      {
+        "group": "p1-reversal",
+        "split": "train",
+        "family": "reversal",
+        "dt_s": 0.85,
+        "load_kg": 0.562,
+        "dynamic": false,
+        "n": 32
+      },
+      {
+        "group": "p1-repeated_approach",
+        "split": "train",
+        "family": "repeated_approach",
+        "dt_s": 0.85,
+        "load_kg": 0.5700000000000001,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p1-cartesian_line",
+        "split": "train",
+        "family": "cartesian_line",
+        "dt_s": 0.85,
+        "load_kg": 0.5780000000000001,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p1-cartesian_circle",
+        "split": "train",
+        "family": "cartesian_circle",
+        "dt_s": 0.85,
+        "load_kg": 0.5860000000000001,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p2-random",
+        "split": "validation",
+        "family": "random",
+        "dt_s": 1.15,
+        "load_kg": 0.19,
+        "dynamic": false,
+        "n": 24
+      },
+      {
+        "group": "p2-latin_hypercube",
+        "split": "validation",
+        "family": "latin_hypercube",
+        "dt_s": 1.15,
+        "load_kg": 0.198,
+        "dynamic": false,
+        "n": 24
+      },
+      {
+        "group": "p2-point_to_point",
+        "split": "validation",
+        "family": "point_to_point",
+        "dt_s": 0.09,
+        "load_kg": 0.20600000000000002,
+        "dynamic": true,
+        "n": 32
+      },
+      {
+        "group": "p2-sinusoid",
+        "split": "validation",
+        "family": "sinusoid",
+        "dt_s": 0.09,
+        "load_kg": 0.214,
+        "dynamic": true,
+        "n": 32
+      },
+      {
+        "group": "p2-reversal",
+        "split": "validation",
+        "family": "reversal",
+        "dt_s": 1.15,
+        "load_kg": 0.222,
+        "dynamic": false,
+        "n": 32
+      },
+      {
+        "group": "p2-repeated_approach",
+        "split": "validation",
+        "family": "repeated_approach",
+        "dt_s": 1.15,
+        "load_kg": 0.23,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p2-cartesian_line",
+        "split": "validation",
+        "family": "cartesian_line",
+        "dt_s": 1.15,
+        "load_kg": 0.238,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p2-cartesian_circle",
+        "split": "validation",
+        "family": "cartesian_circle",
+        "dt_s": 1.15,
+        "load_kg": 0.246,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p3-random",
+        "split": "test",
+        "family": "random",
+        "dt_s": 0.95,
+        "load_kg": 0.42,
+        "dynamic": false,
+        "n": 24
+      },
+      {
+        "group": "p3-latin_hypercube",
+        "split": "test",
+        "family": "latin_hypercube",
+        "dt_s": 0.95,
+        "load_kg": 0.428,
+        "dynamic": false,
+        "n": 24
+      },
+      {
+        "group": "p3-point_to_point",
+        "split": "test",
+        "family": "point_to_point",
+        "dt_s": 0.07,
+        "load_kg": 0.436,
+        "dynamic": true,
+        "n": 32
+      },
+      {
+        "group": "p3-sinusoid",
+        "split": "test",
+        "family": "sinusoid",
+        "dt_s": 0.07,
+        "load_kg": 0.444,
+        "dynamic": true,
+        "n": 32
+      },
+      {
+        "group": "p3-reversal",
+        "split": "test",
+        "family": "reversal",
+        "dt_s": 0.95,
+        "load_kg": 0.45199999999999996,
+        "dynamic": false,
+        "n": 32
+      },
+      {
+        "group": "p3-repeated_approach",
+        "split": "test",
+        "family": "repeated_approach",
+        "dt_s": 0.95,
+        "load_kg": 0.45999999999999996,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p3-cartesian_line",
+        "split": "test",
+        "family": "cartesian_line",
+        "dt_s": 0.95,
+        "load_kg": 0.46799999999999997,
+        "dynamic": false,
+        "n": 20
+      },
+      {
+        "group": "p3-cartesian_circle",
+        "split": "test",
+        "family": "cartesian_circle",
+        "dt_s": 0.95,
+        "load_kg": 0.476,
+        "dynamic": false,
+        "n": 20
+      }
+    ],
+    "units": {
+      "length": "m",
+      "angle": "rad",
+      "time": "s",
+      "mass": "kg",
+      "temperature": "K"
+    },
+    "observation_policy": "encoder_valid & metrology_valid, pose completa"
+  },
+  "datasets": [
+    {
+      "seed": 20261,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20261/observed.npz": "b478adf320a2c2e7a9fdff9eb73e1637624629e826d29a6ec4bb619fec65e0d9",
+        "datasets/20261/evaluation/truth.npz": "a25b88719ab0bd4bd223540fab1b91e89268ddaf4e3698fd85bbd286ffb2bbbd"
+      },
+      "samples": 805,
+      "by_split": {
+        "train": 405,
+        "validation": 199,
+        "test": 201
+      }
+    },
+    {
+      "seed": 20262,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20262/observed.npz": "bf5028a4f09a4989c2998b225e3d7a0125e072575a845beb7d6c4f7d19a5a99b",
+        "datasets/20262/evaluation/truth.npz": "00a098c6a978e549f6d00c2679877f48345f281b6eaf806a5a003b3f0a8505c9"
+      },
+      "samples": 788,
+      "by_split": {
+        "train": 396,
+        "validation": 199,
+        "test": 193
+      }
+    },
+    {
+      "seed": 20263,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20263/observed.npz": "5be1a04490b60233156b6501db70c09c43e07cd71d4831c0155072f74c3201eb",
+        "datasets/20263/evaluation/truth.npz": "46af4a19d615d3c856d578bee9e6d893ac9c029559f45c2e0969fce7142e6142"
+      },
+      "samples": 803,
+      "by_split": {
+        "train": 401,
+        "validation": 202,
+        "test": 200
+      }
+    },
+    {
+      "seed": 20264,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20264/observed.npz": "97ff2b7d5b4546be68056093777b85d7410cfe1007d4a195c6c89f75db509e80",
+        "datasets/20264/evaluation/truth.npz": "c05b23ee0af6e0ff63734916e55c1f7f3871fcbeb27bbcd5e1e8d07214a9d447"
+      },
+      "samples": 797,
+      "by_split": {
+        "train": 396,
+        "validation": 200,
+        "test": 201
+      }
+    },
+    {
+      "seed": 20265,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20265/observed.npz": "f67a2a1b820f49f3517a3ea8234c129a67c2cd25a7457fe2ef2521f4581ed2cd",
+        "datasets/20265/evaluation/truth.npz": "c42f640a4d909a3c9d3af1eada7350624eac16a1ff3111dc6af50a123b61cb39"
+      },
+      "samples": 796,
+      "by_split": {
+        "train": 401,
+        "validation": 200,
+        "test": 195
+      }
+    },
+    {
+      "seed": 20266,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20266/observed.npz": "7840e2a08f9355d5c5cb6eca923b8e7323964cf94d1bea34a543bac94504779c",
+        "datasets/20266/evaluation/truth.npz": "1a56aec04ddac29590d88f02be101f758d486ea58fe5c60248e750e44ca888b1"
+      },
+      "samples": 794,
+      "by_split": {
+        "train": 400,
+        "validation": 198,
+        "test": 196
+      }
+    },
+    {
+      "seed": 20267,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20267/observed.npz": "94b53730252a88bf78fd1492c2461f66167c1221196328b0a14d7d56f435f356",
+        "datasets/20267/evaluation/truth.npz": "ac6a93b1fcdd71ae0eed540fb72035117868b5effca24f2161229d1efdfaf9fd"
+      },
+      "samples": 804,
+      "by_split": {
+        "train": 404,
+        "validation": 200,
+        "test": 200
+      }
+    },
+    {
+      "seed": 20268,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20268/observed.npz": "f7fb8f452f6ec792118cea703d3fea8cacfadfdc55a04c3f007f722ffbd4b00f",
+        "datasets/20268/evaluation/truth.npz": "2ab97231d26a54aa6215458fb14a22907c61536f17da942a0d381a8b874d899c"
+      },
+      "samples": 805,
+      "by_split": {
+        "train": 406,
+        "validation": 197,
+        "test": 202
+      }
+    },
+    {
+      "seed": 20269,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20269/observed.npz": "b06c439824a30574c9cc49f18c859c4d6fc4ce05ba263369c5d1227231704325",
+        "datasets/20269/evaluation/truth.npz": "f9817bb24f826a5e407ad5787c6e70d1f26ed9497d53c56abe5a7bb3cefa8dc9"
+      },
+      "samples": 796,
+      "by_split": {
+        "train": 400,
+        "validation": 201,
+        "test": 195
+      }
+    },
+    {
+      "seed": 20270,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20270/observed.npz": "4f08d5d044f8d099bcb75f7f8d4e9d5291269934e250c5b9634d4c60eefb20db",
+        "datasets/20270/evaluation/truth.npz": "7de89963f802d12129bd8423c90cacc1e89e036a8a280845f97077c1fe2fd04c"
+      },
+      "samples": 804,
+      "by_split": {
+        "train": 407,
+        "validation": 199,
+        "test": 198
+      }
+    },
+    {
+      "seed": 20271,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20271/observed.npz": "62edeb37d7a3bf2a56329acc7e88265ed6ff9722dd2d9906fd5e4604bdf26eef",
+        "datasets/20271/evaluation/truth.npz": "6c38778ea56f61df9f013a34adcb6cf648733f9cc8a9718c5ae17e9f41479312"
+      },
+      "samples": 801,
+      "by_split": {
+        "train": 401,
+        "validation": 199,
+        "test": 201
+      }
+    },
+    {
+      "seed": 20272,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20272/observed.npz": "0ced053781131e3aacbae30edadacd003c61d50b522b576677ee90317945cc5a",
+        "datasets/20272/evaluation/truth.npz": "1662b3019c7b5bc0394cf9a66ccaf98dde181bf9881856a02463eac575e6b33f"
+      },
+      "samples": 800,
+      "by_split": {
+        "train": 399,
+        "validation": 199,
+        "test": 202
+      }
+    },
+    {
+      "seed": 20273,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20273/observed.npz": "ce44cb96ddb9258cfabaec2409948858414622b0e8ec50912cef5fa18c8494f0",
+        "datasets/20273/evaluation/truth.npz": "6227dc66ff26b84463ad97b4b51d829b06f3d287cc96fb74177e962cae1d3613"
+      },
+      "samples": 800,
+      "by_split": {
+        "train": 404,
+        "validation": 198,
+        "test": 198
+      }
+    },
+    {
+      "seed": 20274,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20274/observed.npz": "4cdac4799b2e01acc9b3b3ede5d4e968f22a78bdb740ea756d93fb2ffeba0449",
+        "datasets/20274/evaluation/truth.npz": "01576f5205234d9f30f2d82a3f3f1aa9bd10747f8b520d0be4cb88a1570b53f5"
+      },
+      "samples": 807,
+      "by_split": {
+        "train": 404,
+        "validation": 202,
+        "test": 201
+      }
+    },
+    {
+      "seed": 20275,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20275/observed.npz": "dedf43bfb28aa777c5ae48420381bb4390c4573e6d331f6e45c94a679f9c2802",
+        "datasets/20275/evaluation/truth.npz": "d9beb6ad9c5c1c4da20340c2b2f429ecc81ea8bd9c5334a90e88ac34a2bdce18"
+      },
+      "samples": 796,
+      "by_split": {
+        "train": 393,
+        "validation": 203,
+        "test": 200
+      }
+    },
+    {
+      "seed": 20276,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20276/observed.npz": "8cb4bb10213f1fdf9855624eabf1c40b044385473f1461081c362d32bd591e76",
+        "datasets/20276/evaluation/truth.npz": "e7c1f2a2c0a7f5914b00f79fcc8be48726f07cec8f35797a20659d4f51a46673"
+      },
+      "samples": 793,
+      "by_split": {
+        "train": 394,
+        "validation": 201,
+        "test": 198
+      }
+    },
+    {
+      "seed": 20277,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20277/observed.npz": "d7de866c3fe685930b266e26c546e1270f64ec782d7c55d785ae3824f09ccec5",
+        "datasets/20277/evaluation/truth.npz": "53ac1b54ff9234d5faaef2066eacd4d4dcf03c2caa8a98357a6b1e98e020fac9"
+      },
+      "samples": 804,
+      "by_split": {
+        "train": 404,
+        "validation": 199,
+        "test": 201
+      }
+    },
+    {
+      "seed": 20278,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20278/observed.npz": "1d22481b1d9472249f6de30b04800a1f2f5bd62be06bbe8bc2101424e586a850",
+        "datasets/20278/evaluation/truth.npz": "d28c95f2386d59e532c35eaa1845d2a10601c5f5a8f05dbfc65f2f932576b99c"
+      },
+      "samples": 805,
+      "by_split": {
+        "train": 402,
+        "validation": 203,
+        "test": 200
+      }
+    },
+    {
+      "seed": 20279,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20279/observed.npz": "d7b5e7f6988f42f8c80aac1268421b103f18ceacd1e6909363b34be4879f6117",
+        "datasets/20279/evaluation/truth.npz": "9728b198fe5a5bd2b8d1216749408cdd51ec62c014a4ecc6710b4760baaa012a"
+      },
+      "samples": 802,
+      "by_split": {
+        "train": 402,
+        "validation": 198,
+        "test": 202
+      }
+    },
+    {
+      "seed": 20280,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20280/observed.npz": "b20c074b40d6c8b25076e8c66b913211dd0b5780dbc786417084cefd36554bdc",
+        "datasets/20280/evaluation/truth.npz": "58906ea11c9253a94da9486e8189723c357fb6a8c85b2c8d17c781c6f2236c84"
+      },
+      "samples": 800,
+      "by_split": {
+        "train": 403,
+        "validation": 201,
+        "test": 196
+      }
+    },
+    {
+      "seed": 20281,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20281/observed.npz": "e45f66cbb92a84758766184f514f57e511bf26d424dda715cb7c71ec6050605b",
+        "datasets/20281/evaluation/truth.npz": "280363b77fe179ba8c01c55bfb1cc62eb55e9bcbf7e1636fff87660926278e27"
+      },
+      "samples": 803,
+      "by_split": {
+        "train": 399,
+        "validation": 201,
+        "test": 203
+      }
+    },
+    {
+      "seed": 20282,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20282/observed.npz": "92b78b9bea32b99d30b362a65276f59c96cca40db0eb761025fde18f41cc0752",
+        "datasets/20282/evaluation/truth.npz": "8cc68a7a9c6057b3d8fa0b3e1ece7bd45fa1f3f3393a970eb5fea73e59184d99"
+      },
+      "samples": 800,
+      "by_split": {
+        "train": 396,
+        "validation": 204,
+        "test": 200
+      }
+    },
+    {
+      "seed": 20283,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20283/observed.npz": "703c8eef51843ccafc7c2ea60c89acdc7192b3411e90d47fda3210253b900314",
+        "datasets/20283/evaluation/truth.npz": "f0940b699636ebcbc8c80b00357944631ab8dfb4bf10eae7781b945585cbff79"
+      },
+      "samples": 800,
+      "by_split": {
+        "train": 399,
+        "validation": 202,
+        "test": 199
+      }
+    },
+    {
+      "seed": 20284,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20284/observed.npz": "d1cd8ed516755ea102aaf047e3ce17490682eedf581f4e7d45f34c88ce4b9f3e",
+        "datasets/20284/evaluation/truth.npz": "203eb3ac863b02540c9750f63e361d616fc2c80b662ade64ce95e6077fa15bb4"
+      },
+      "samples": 807,
+      "by_split": {
+        "train": 404,
+        "validation": 202,
+        "test": 201
+      }
+    },
+    {
+      "seed": 20285,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20285/observed.npz": "e45a5a44a184fa0fcf75a95a369b8e55594584010a6ecdb0715ac32608aea9e2",
+        "datasets/20285/evaluation/truth.npz": "de4e0dbad75b89c1d393e062776572e0018a2729f43bd41e6ee419edf9e270fb"
+      },
+      "samples": 792,
+      "by_split": {
+        "train": 394,
+        "validation": 198,
+        "test": 200
+      }
+    },
+    {
+      "seed": 20286,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20286/observed.npz": "4991459baef3f42107860804c920e74ed42055f7d7787a6a6153f97dea43a9be",
+        "datasets/20286/evaluation/truth.npz": "d0c8e8a72fb8e06344ec78f19d37b65da47f4f00fa270f6b39c5b9885de2398e"
+      },
+      "samples": 793,
+      "by_split": {
+        "train": 397,
+        "validation": 199,
+        "test": 197
+      }
+    },
+    {
+      "seed": 20287,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20287/observed.npz": "d56454cd7684b815ba1fd871556e258be73da1a527fb489d30a2a60c478f9f41",
+        "datasets/20287/evaluation/truth.npz": "61e7a135368e12d9f4abc452d97fb0013ae802fad3bf5e45d8c76b28f2ab29e5"
+      },
+      "samples": 803,
+      "by_split": {
+        "train": 401,
+        "validation": 200,
+        "test": 202
+      }
+    },
+    {
+      "seed": 20288,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20288/observed.npz": "775a54bfe5eb6f1c6b4782015fc88308599a2e59e5a44fd8bb80217ad7d15042",
+        "datasets/20288/evaluation/truth.npz": "463f5432fbeb22aac7851e24e992f0b4417f1b31b34c0b9a3e4addb042d4e3c7"
+      },
+      "samples": 801,
+      "by_split": {
+        "train": 400,
+        "validation": 201,
+        "test": 200
+      }
+    },
+    {
+      "seed": 20289,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20289/observed.npz": "945e9857e2d09a23af59af9c911c0726a923efea6600737073656cc281e04939",
+        "datasets/20289/evaluation/truth.npz": "c3415711ff16ab6bd1786fc9fa22f927ae95f7679092efc6ad28e4caad4cc750"
+      },
+      "samples": 807,
+      "by_split": {
+        "train": 401,
+        "validation": 202,
+        "test": 204
+      }
+    },
+    {
+      "seed": 20290,
+      "profile": "L2",
+      "sha256": {
+        "datasets/20290/observed.npz": "db24229639a3bb71e47b628c0f63b2c09fc61f75ac0ff976ae63b938cad70e04",
+        "datasets/20290/evaluation/truth.npz": "f39e5dcb096444960f3fc2394ad0dc800f0e95c66eb3cbd3eb6e70d26cb860c0"
+      },
+      "samples": 801,
+      "by_split": {
+        "train": 400,
+        "validation": 201,
+        "test": 200
+      }
+    }
+  ],
+  "warnings": [],
+  "status": "completed",
+  "wall_time_s": 57.47670033300005
+}
