@@ -1,0 +1,1962 @@
+[
+  {
+    "seed": 20261,
+    "robot_id": "synthetic-20261",
+    "test_group": "p3-cartesian_circle",
+    "trajectory_sha256": "7dc19c38d9f96ac98d21eb32f2b9946170e02f53eda9beb15c730fae6d96c8bd",
+    "training_sha256": "677699f7cbad461cc53147b12f3f11b2ac0f96855d711137053fbb71c0150a4d",
+    "trajectory_source": "stored_npz",
+    "observed_training_sha256": "677699f7cbad461cc53147b12f3f11b2ac0f96855d711137053fbb71c0150a4d",
+    "training_hash_matches": true,
+    "quasistatic_points": 20,
+    "counterfactual_quasistatic": {
+      "nominal": {
+        "position_rmse_mm": 2.8939588213640004,
+        "position_p95_mm": 3.4895221890052834,
+        "orientation_rmse_deg": 0.5950805813842279
+      },
+      "calibrated": {
+        "position_rmse_mm": 1.6345097276198763,
+        "position_p95_mm": 2.5526647689110735,
+        "orientation_rmse_deg": 0.29722228974459103
+      },
+      "changed_offline": {
+        "position_rmse_mm": 7.614008343313587,
+        "position_p95_mm": 8.99599090028529,
+        "orientation_rmse_deg": 1.4782272890767303
+      }
+    },
+    "settings": [
+      {
+        "config": {
+          "link": "local",
+          "packet_bytes": 96,
+          "bandwidth_kbps": 10000,
+          "latency_ms": 0.2,
+          "jitter_ms": 0.1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4904129,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.28259999999999996,
+              "wake_lag_p95_ms": 0.549495,
+              "wake_lag_max_ms": 0.5932999999999999,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 6.2402999999999995
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 8.134
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 6.377599999999999
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 11.6565
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 7.1998999999999995
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.0003555148463432888,
+              -0.01207721672490761,
+              0.012057993145026358,
+              0.002422432872179181,
+              -0.006212841791244886,
+              0.001703837678086858
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.3050263373928184,
+              "position_p95_mm": 1.9204941250594567,
+              "orientation_rmse_deg": 0.2350947912980573,
+              "joint_tracking_rmse_deg": 0.49618644300238146
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.6345097276198763,
+              "position_p95_mm": 2.5526647689110735,
+              "orientation_rmse_deg": 0.29722228974459103
+            }
+          },
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4903584,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.34265,
+              "wake_lag_p95_ms": 0.5743799999999999,
+              "wake_lag_max_ms": 1.0781,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 5.7978
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 9.386
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 7.8035
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 9.796899999999999
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 11.5732
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.0003555148463432888,
+              -0.01207721672490761,
+              0.012057993145026358,
+              0.002422432872179181,
+              -0.006212841791244886,
+              0.001703837678086858
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.3050263373928184,
+              "position_p95_mm": 1.9204941250594567,
+              "orientation_rmse_deg": 0.2350947912980573,
+              "joint_tracking_rmse_deg": 0.49618644300238146
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.6345097276198763,
+              "position_p95_mm": 2.5526647689110735,
+              "orientation_rmse_deg": 0.29722228974459103
+            }
+          },
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4902573,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.39025,
+              "wake_lag_p95_ms": 0.637465,
+              "wake_lag_max_ms": 0.9403999999999999,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              -0.0003555148463432888,
+              -0.01207721672490761,
+              0.012057993145026358,
+              0.002422432872179181,
+              -0.006212841791244886,
+              0.001703837678086858
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.3050263373928184,
+              "position_p95_mm": 1.9204941250594567,
+              "orientation_rmse_deg": 0.2350947912980573,
+              "joint_tracking_rmse_deg": 0.49618644300238146
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.6345097276198763,
+              "position_p95_mm": 2.5526647689110735,
+              "orientation_rmse_deg": 0.29722228974459103
+            }
+          }
+        ]
+      },
+      {
+        "config": {
+          "link": "limited",
+          "packet_bytes": 1024,
+          "bandwidth_kbps": 512,
+          "latency_ms": 3,
+          "jitter_ms": 1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4903513,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.37479999999999997,
+              "wake_lag_p95_ms": 0.8355249999999999,
+              "wake_lag_max_ms": 1.041,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 5.3519
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 7.379099999999999
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 6.0645
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 12.293299999999999
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 10.902199999999999
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.0003555148463432888,
+              -0.01207721672490761,
+              0.012057993145026358,
+              0.002422432872179181,
+              -0.006212841791244886,
+              0.001703837678086858
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.7811109350330419,
+              "position_p95_mm": 2.9081655870085696,
+              "orientation_rmse_deg": 0.19647246528812098,
+              "joint_tracking_rmse_deg": 0.5060061471885645
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.6345097276198763,
+              "position_p95_mm": 2.5526647689110735,
+              "orientation_rmse_deg": 0.29722228974459103
+            }
+          },
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4906929,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.33755,
+              "wake_lag_p95_ms": 0.6155199999999997,
+              "wake_lag_max_ms": 0.9568,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 7.3613
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 7.226
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 7.940799999999999
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 8.5075
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 5.7168
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.0003555148463432888,
+              -0.01207721672490761,
+              0.012057993145026358,
+              0.002422432872179181,
+              -0.006212841791244886,
+              0.001703837678086858
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.7811109350330419,
+              "position_p95_mm": 2.9081655870085696,
+              "orientation_rmse_deg": 0.19647246528812098,
+              "joint_tracking_rmse_deg": 0.5060061471885645
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.6345097276198763,
+              "position_p95_mm": 2.5526647689110735,
+              "orientation_rmse_deg": 0.29722228974459103
+            }
+          },
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4903522,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.42679999999999996,
+              "wake_lag_p95_ms": 1.0199599999999998,
+              "wake_lag_max_ms": 1.3239999999999998,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              -0.0003555148463432888,
+              -0.01207721672490761,
+              0.012057993145026358,
+              0.002422432872179181,
+              -0.006212841791244886,
+              0.001703837678086858
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.7811109350330419,
+              "position_p95_mm": 2.9081655870085696,
+              "orientation_rmse_deg": 0.19647246528812098,
+              "joint_tracking_rmse_deg": 0.5060061471885645
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.6345097276198763,
+              "position_p95_mm": 2.5526647689110735,
+              "orientation_rmse_deg": 0.29722228974459103
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20262,
+    "robot_id": "synthetic-20262",
+    "test_group": "p3-cartesian_circle",
+    "trajectory_sha256": "9101732e6444bd22f625c386a10a33132bd537b11a22c7a3a60f8f5b24a2e0cf",
+    "training_sha256": "c76d32d2cd0de67f24e6da8209288e06866b1ddc528f557ca42e82f0ce344da6",
+    "trajectory_source": "stored_npz",
+    "observed_training_sha256": "c76d32d2cd0de67f24e6da8209288e06866b1ddc528f557ca42e82f0ce344da6",
+    "training_hash_matches": true,
+    "quasistatic_points": 18,
+    "counterfactual_quasistatic": {
+      "nominal": {
+        "position_rmse_mm": 4.47661936865753,
+        "position_p95_mm": 5.172047566879921,
+        "orientation_rmse_deg": 0.7652826521273373
+      },
+      "calibrated": {
+        "position_rmse_mm": 1.571067578162839,
+        "position_p95_mm": 2.2632412801920414,
+        "orientation_rmse_deg": 0.3243280139767277
+      },
+      "changed_offline": {
+        "position_rmse_mm": 8.835630277065752,
+        "position_p95_mm": 9.997686730010694,
+        "orientation_rmse_deg": 1.2580265694174428
+      }
+    },
+    "settings": [
+      {
+        "config": {
+          "link": "local",
+          "packet_bytes": 96,
+          "bandwidth_kbps": 10000,
+          "latency_ms": 0.2,
+          "jitter_ms": 0.1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4902832,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.369,
+              "wake_lag_p95_ms": 0.6699249999999998,
+              "wake_lag_max_ms": 0.8065,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 5.484999999999999
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 7.3849
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 5.4421
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 5.133
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 4.9501
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              0.008587509110343726,
+              -0.01059883442646866,
+              0.0004425715997759065,
+              -0.0028333573759901144,
+              -0.003679166508790935,
+              0.0024591054097141195
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.8093756845001383,
+              "position_p95_mm": 2.551285013638709,
+              "orientation_rmse_deg": 0.2582625556093837,
+              "joint_tracking_rmse_deg": 0.43512474320579975
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.571067578162839,
+              "position_p95_mm": 2.2632412801920414,
+              "orientation_rmse_deg": 0.3243280139767277
+            }
+          },
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4905896,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.33409999999999995,
+              "wake_lag_p95_ms": 0.5577,
+              "wake_lag_max_ms": 0.8631,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 13.650599999999999
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 9.8071
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 11.4765
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 8.2011
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 8.4809
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              0.008587509110343726,
+              -0.01059883442646866,
+              0.0004425715997759065,
+              -0.0028333573759901144,
+              -0.003679166508790935,
+              0.0024591054097141195
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.8093756845001383,
+              "position_p95_mm": 2.551285013638709,
+              "orientation_rmse_deg": 0.2582625556093837,
+              "joint_tracking_rmse_deg": 0.43512474320579975
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.571067578162839,
+              "position_p95_mm": 2.2632412801920414,
+              "orientation_rmse_deg": 0.3243280139767277
+            }
+          },
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4904928,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.36765000000000003,
+              "wake_lag_p95_ms": 0.58788,
+              "wake_lag_max_ms": 1.3682999999999998,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              0.008587509110343726,
+              -0.01059883442646866,
+              0.0004425715997759065,
+              -0.0028333573759901144,
+              -0.003679166508790935,
+              0.0024591054097141195
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.8093756845001383,
+              "position_p95_mm": 2.551285013638709,
+              "orientation_rmse_deg": 0.2582625556093837,
+              "joint_tracking_rmse_deg": 0.43512474320579975
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.571067578162839,
+              "position_p95_mm": 2.2632412801920414,
+              "orientation_rmse_deg": 0.3243280139767277
+            }
+          }
+        ]
+      },
+      {
+        "config": {
+          "link": "limited",
+          "packet_bytes": 1024,
+          "bandwidth_kbps": 512,
+          "latency_ms": 3,
+          "jitter_ms": 1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4904757,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.2895,
+              "wake_lag_p95_ms": 0.5921149999999998,
+              "wake_lag_max_ms": 0.7860999999999999,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 6.3362
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 7.5054
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 8.494399999999999
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 8.2793
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 7.4841999999999995
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              0.008587509110343726,
+              -0.01059883442646866,
+              0.0004425715997759065,
+              -0.0028333573759901144,
+              -0.003679166508790935,
+              0.0024591054097141195
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.3177405501322186,
+              "position_p95_mm": 3.5548720473107274,
+              "orientation_rmse_deg": 0.2712570417266703,
+              "joint_tracking_rmse_deg": 0.4599388318771323
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.571067578162839,
+              "position_p95_mm": 2.2632412801920414,
+              "orientation_rmse_deg": 0.3243280139767277
+            }
+          },
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4901407,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.34109999999999996,
+              "wake_lag_p95_ms": 0.6482749999999999,
+              "wake_lag_max_ms": 0.7157,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 6.51
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 6.4688
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 5.7509999999999994
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 7.0299
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 8.5738
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              0.008587509110343726,
+              -0.01059883442646866,
+              0.0004425715997759065,
+              -0.0028333573759901144,
+              -0.003679166508790935,
+              0.0024591054097141195
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.3177405501322186,
+              "position_p95_mm": 3.5548720473107274,
+              "orientation_rmse_deg": 0.2712570417266703,
+              "joint_tracking_rmse_deg": 0.4599388318771323
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.571067578162839,
+              "position_p95_mm": 2.2632412801920414,
+              "orientation_rmse_deg": 0.3243280139767277
+            }
+          },
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.490565,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.3217,
+              "wake_lag_p95_ms": 0.5886549999999999,
+              "wake_lag_max_ms": 0.8995,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              0.008587509110343726,
+              -0.01059883442646866,
+              0.0004425715997759065,
+              -0.0028333573759901144,
+              -0.003679166508790935,
+              0.0024591054097141195
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.3177405501322186,
+              "position_p95_mm": 3.5548720473107274,
+              "orientation_rmse_deg": 0.2712570417266703,
+              "joint_tracking_rmse_deg": 0.4599388318771323
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.571067578162839,
+              "position_p95_mm": 2.2632412801920414,
+              "orientation_rmse_deg": 0.3243280139767277
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20263,
+    "robot_id": "synthetic-20263",
+    "test_group": "p3-cartesian_circle",
+    "trajectory_sha256": "f734ae6cf1e0a788fc16a063da4a7b269f941bb26463f70f0c36c283aa5527a8",
+    "training_sha256": "f7fe587ed7864806b50304aef457cd72aaec52d15dcef14d6a8ab8a1cc806f18",
+    "trajectory_source": "stored_npz",
+    "observed_training_sha256": "f7fe587ed7864806b50304aef457cd72aaec52d15dcef14d6a8ab8a1cc806f18",
+    "training_hash_matches": true,
+    "quasistatic_points": 18,
+    "counterfactual_quasistatic": {
+      "nominal": {
+        "position_rmse_mm": 2.9304560081807964,
+        "position_p95_mm": 3.7832120261252795,
+        "orientation_rmse_deg": 0.7313426625854583
+      },
+      "calibrated": {
+        "position_rmse_mm": 1.2136681273819345,
+        "position_p95_mm": 1.6864772653904785,
+        "orientation_rmse_deg": 0.3576613431036053
+      },
+      "changed_offline": {
+        "position_rmse_mm": 8.382072674056937,
+        "position_p95_mm": 9.522369882427906,
+        "orientation_rmse_deg": 1.4066254271448433
+      }
+    },
+    "settings": [
+      {
+        "config": {
+          "link": "local",
+          "packet_bytes": 96,
+          "bandwidth_kbps": 10000,
+          "latency_ms": 0.2,
+          "jitter_ms": 0.1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4906239,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.36319999999999997,
+              "wake_lag_p95_ms": 0.5486449999999999,
+              "wake_lag_max_ms": 0.6867,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              -0.006004422909492236,
+              -0.006189217827768428,
+              0.00601353252799679,
+              0.0029625974305019158,
+              0.0005149270412347166,
+              0.0029914085758679793
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.5716497274387233,
+              "position_p95_mm": 2.4224596891680164,
+              "orientation_rmse_deg": 0.34489474204470444,
+              "joint_tracking_rmse_deg": 0.32453258244953326
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.2136681273819345,
+              "position_p95_mm": 1.6864772653904785,
+              "orientation_rmse_deg": 0.3576613431036053
+            }
+          },
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4901874,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.33399999999999996,
+              "wake_lag_p95_ms": 0.7329899999999999,
+              "wake_lag_max_ms": 1.0514,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 7.289499999999999
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 11.3253
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 8.8634
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 11.5281
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 10.107
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.006004422909492236,
+              -0.006189217827768428,
+              0.00601353252799679,
+              0.0029625974305019158,
+              0.0005149270412347166,
+              0.0029914085758679793
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.5716497274387233,
+              "position_p95_mm": 2.4224596891680164,
+              "orientation_rmse_deg": 0.34489474204470444,
+              "joint_tracking_rmse_deg": 0.32453258244953326
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.2136681273819345,
+              "position_p95_mm": 1.6864772653904785,
+              "orientation_rmse_deg": 0.3576613431036053
+            }
+          },
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4905164,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.33445,
+              "wake_lag_p95_ms": 0.570225,
+              "wake_lag_max_ms": 0.6379,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 12.5366
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 10.2011
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 9.6876
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 8.001999999999999
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 8.494299999999999
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.006004422909492236,
+              -0.006189217827768428,
+              0.00601353252799679,
+              0.0029625974305019158,
+              0.0005149270412347166,
+              0.0029914085758679793
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.5716497274387233,
+              "position_p95_mm": 2.4224596891680164,
+              "orientation_rmse_deg": 0.34489474204470444,
+              "joint_tracking_rmse_deg": 0.32453258244953326
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.2136681273819345,
+              "position_p95_mm": 1.6864772653904785,
+              "orientation_rmse_deg": 0.3576613431036053
+            }
+          }
+        ]
+      },
+      {
+        "config": {
+          "link": "limited",
+          "packet_bytes": 1024,
+          "bandwidth_kbps": 512,
+          "latency_ms": 3,
+          "jitter_ms": 1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4907976,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.3165,
+              "wake_lag_p95_ms": 0.5598799999999998,
+              "wake_lag_max_ms": 0.7714,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              -0.006004422909492236,
+              -0.006189217827768428,
+              0.00601353252799679,
+              0.0029625974305019158,
+              0.0005149270412347166,
+              0.0029914085758679793
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.122920804130829,
+              "position_p95_mm": 3.461014559507497,
+              "orientation_rmse_deg": 0.2991929524844466,
+              "joint_tracking_rmse_deg": 0.3291693380387233
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.2136681273819345,
+              "position_p95_mm": 1.6864772653904785,
+              "orientation_rmse_deg": 0.3576613431036053
+            }
+          },
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4904489,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.39015,
+              "wake_lag_p95_ms": 0.5710899999999999,
+              "wake_lag_max_ms": 0.7586999999999999,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 9.2082
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 11.6685
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 9.0405
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 10.7068
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 10.1045
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.006004422909492236,
+              -0.006189217827768428,
+              0.00601353252799679,
+              0.0029625974305019158,
+              0.0005149270412347166,
+              0.0029914085758679793
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.122920804130829,
+              "position_p95_mm": 3.461014559507497,
+              "orientation_rmse_deg": 0.2991929524844466,
+              "joint_tracking_rmse_deg": 0.3291693380387233
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.2136681273819345,
+              "position_p95_mm": 1.6864772653904785,
+              "orientation_rmse_deg": 0.3576613431036053
+            }
+          },
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4906022,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.39649999999999996,
+              "wake_lag_p95_ms": 0.6991049999999998,
+              "wake_lag_max_ms": 1.2459,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 6.9372
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 12.276399999999999
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 10.791
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 9.1801
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 9.4077
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.006004422909492236,
+              -0.006189217827768428,
+              0.00601353252799679,
+              0.0029625974305019158,
+              0.0005149270412347166,
+              0.0029914085758679793
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.122920804130829,
+              "position_p95_mm": 3.461014559507497,
+              "orientation_rmse_deg": 0.2991929524844466,
+              "joint_tracking_rmse_deg": 0.3291693380387233
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.2136681273819345,
+              "position_p95_mm": 1.6864772653904785,
+              "orientation_rmse_deg": 0.3576613431036053
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20264,
+    "robot_id": "synthetic-20264",
+    "test_group": "p3-cartesian_circle",
+    "trajectory_sha256": "7dc19c38d9f96ac98d21eb32f2b9946170e02f53eda9beb15c730fae6d96c8bd",
+    "training_sha256": "63cd517e0ca60608d8dc248df8343fa835b99518ae43879d5e3dda34d3ae91a5",
+    "trajectory_source": "stored_npz",
+    "observed_training_sha256": "63cd517e0ca60608d8dc248df8343fa835b99518ae43879d5e3dda34d3ae91a5",
+    "training_hash_matches": true,
+    "quasistatic_points": 20,
+    "counterfactual_quasistatic": {
+      "nominal": {
+        "position_rmse_mm": 2.583713809017863,
+        "position_p95_mm": 3.5333610911435285,
+        "orientation_rmse_deg": 1.3741859139101928
+      },
+      "calibrated": {
+        "position_rmse_mm": 1.7295370953353484,
+        "position_p95_mm": 2.6354726678585814,
+        "orientation_rmse_deg": 0.27949641584108437
+      },
+      "changed_offline": {
+        "position_rmse_mm": 7.748861413936684,
+        "position_p95_mm": 9.067839110677257,
+        "orientation_rmse_deg": 1.640737247160769
+      }
+    },
+    "settings": [
+      {
+        "config": {
+          "link": "local",
+          "packet_bytes": 96,
+          "bandwidth_kbps": 10000,
+          "latency_ms": 0.2,
+          "jitter_ms": 0.1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4904566,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.30379999999999996,
+              "wake_lag_p95_ms": 0.6246299999999999,
+              "wake_lag_max_ms": 1.1065,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 7.588299999999999
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 6.4433
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 7.957199999999999
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 10.8216
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 9.328999999999999
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.008375777557522016,
+              -0.0033476432896561393,
+              -4.863565940166157e-05,
+              0.0032703405661237655,
+              -0.00860835717264076,
+              0.004922676779450133
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.502011767715983,
+              "position_p95_mm": 2.055438494804232,
+              "orientation_rmse_deg": 0.18303250944056043,
+              "joint_tracking_rmse_deg": 0.373552035389164
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.7295370953353484,
+              "position_p95_mm": 2.6354726678585814,
+              "orientation_rmse_deg": 0.27949641584108437
+            }
+          },
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4902414,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.32939999999999997,
+              "wake_lag_p95_ms": 0.5710149999999999,
+              "wake_lag_max_ms": 0.6779,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 7.6347
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 8.4779
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 8.1866
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 6.8655
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 6.4879999999999995
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.008375777557522016,
+              -0.0033476432896561393,
+              -4.863565940166157e-05,
+              0.0032703405661237655,
+              -0.00860835717264076,
+              0.004922676779450133
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.502011767715983,
+              "position_p95_mm": 2.055438494804232,
+              "orientation_rmse_deg": 0.18303250944056043,
+              "joint_tracking_rmse_deg": 0.373552035389164
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.7295370953353484,
+              "position_p95_mm": 2.6354726678585814,
+              "orientation_rmse_deg": 0.27949641584108437
+            }
+          },
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4902083,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.3953,
+              "wake_lag_p95_ms": 0.54929,
+              "wake_lag_max_ms": 0.7374999999999999,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              -0.008375777557522016,
+              -0.0033476432896561393,
+              -4.863565940166157e-05,
+              0.0032703405661237655,
+              -0.00860835717264076,
+              0.004922676779450133
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.502011767715983,
+              "position_p95_mm": 2.055438494804232,
+              "orientation_rmse_deg": 0.18303250944056043,
+              "joint_tracking_rmse_deg": 0.373552035389164
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.7295370953353484,
+              "position_p95_mm": 2.6354726678585814,
+              "orientation_rmse_deg": 0.27949641584108437
+            }
+          }
+        ]
+      },
+      {
+        "config": {
+          "link": "limited",
+          "packet_bytes": 1024,
+          "bandwidth_kbps": 512,
+          "latency_ms": 3,
+          "jitter_ms": 1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4904865,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.40964999999999996,
+              "wake_lag_p95_ms": 0.6931199999999998,
+              "wake_lag_max_ms": 1.2127,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 6.042
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 7.9859
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 9.4611
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 7.6133
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 7.339099999999999
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.008375777557522016,
+              -0.0033476432896561393,
+              -4.863565940166157e-05,
+              0.0032703405661237655,
+              -0.00860835717264076,
+              0.004922676779450133
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.9902121274439586,
+              "position_p95_mm": 3.070274735735779,
+              "orientation_rmse_deg": 0.19684172664754165,
+              "joint_tracking_rmse_deg": 0.3727164997332846
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.7295370953353484,
+              "position_p95_mm": 2.6354726678585814,
+              "orientation_rmse_deg": 0.27949641584108437
+            }
+          },
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4904423,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.3235,
+              "wake_lag_p95_ms": 0.6586299999999999,
+              "wake_lag_max_ms": 3.3728,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 6.2009
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 10.453
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 11.073699999999999
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 10.383199999999999
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 9.4071
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              -0.008375777557522016,
+              -0.0033476432896561393,
+              -4.863565940166157e-05,
+              0.0032703405661237655,
+              -0.00860835717264076,
+              0.004922676779450133
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.9902121274439586,
+              "position_p95_mm": 3.070274735735779,
+              "orientation_rmse_deg": 0.19684172664754165,
+              "joint_tracking_rmse_deg": 0.3727164997332846
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.7295370953353484,
+              "position_p95_mm": 2.6354726678585814,
+              "orientation_rmse_deg": 0.27949641584108437
+            }
+          },
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4905444,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.2834,
+              "wake_lag_p95_ms": 0.7172899999999991,
+              "wake_lag_max_ms": 1.4482,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              -0.008375777557522016,
+              -0.0033476432896561393,
+              -4.863565940166157e-05,
+              0.0032703405661237655,
+              -0.00860835717264076,
+              0.004922676779450133
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.9902121274439586,
+              "position_p95_mm": 3.070274735735779,
+              "orientation_rmse_deg": 0.19684172664754165,
+              "joint_tracking_rmse_deg": 0.3727164997332846
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.7295370953353484,
+              "position_p95_mm": 2.6354726678585814,
+              "orientation_rmse_deg": 0.27949641584108437
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 20265,
+    "robot_id": "synthetic-20265",
+    "test_group": "p3-cartesian_circle",
+    "trajectory_sha256": "7dc19c38d9f96ac98d21eb32f2b9946170e02f53eda9beb15c730fae6d96c8bd",
+    "training_sha256": "b220f83c3c28cd9f161b40b7f447b855bdf53d35136175c233392dc16ef0058a",
+    "trajectory_source": "stored_npz",
+    "observed_training_sha256": "b220f83c3c28cd9f161b40b7f447b855bdf53d35136175c233392dc16ef0058a",
+    "training_hash_matches": true,
+    "quasistatic_points": 20,
+    "counterfactual_quasistatic": {
+      "nominal": {
+        "position_rmse_mm": 4.005626578749865,
+        "position_p95_mm": 4.645448714243304,
+        "orientation_rmse_deg": 0.9243765288961546
+      },
+      "calibrated": {
+        "position_rmse_mm": 1.3943660424847648,
+        "position_p95_mm": 1.7671891958507413,
+        "orientation_rmse_deg": 0.3114636030069512
+      },
+      "changed_offline": {
+        "position_rmse_mm": 8.465067457594001,
+        "position_p95_mm": 9.588178575899692,
+        "orientation_rmse_deg": 1.5394902228849108
+      }
+    },
+    "settings": [
+      {
+        "config": {
+          "link": "local",
+          "packet_bytes": 96,
+          "bandwidth_kbps": 10000,
+          "latency_ms": 0.2,
+          "jitter_ms": 0.1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4901151,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.2798,
+              "wake_lag_p95_ms": 0.5609399999999999,
+              "wake_lag_max_ms": 0.9263,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 7.687399999999999
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 9.231
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 8.3836
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 8.3475
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 9.4249
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              0.0024350278498547137,
+              -0.007550659913214636,
+              9.990921968962002e-05,
+              -0.0005694378747421448,
+              -0.01040646493834278,
+              -0.002095042079189296
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.820969312194192,
+              "position_p95_mm": 2.7292920338589357,
+              "orientation_rmse_deg": 0.30533500569132094,
+              "joint_tracking_rmse_deg": 0.37098731527744827
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.3943660424847648,
+              "position_p95_mm": 1.7671891958507413,
+              "orientation_rmse_deg": 0.3114636030069512
+            }
+          },
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4904183,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.3696,
+              "wake_lag_p95_ms": 0.7252949999999991,
+              "wake_lag_max_ms": 1.0376999999999998,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 6.871499999999999
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 8.181899999999999
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 10.408299999999999
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 8.612
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 7.7162
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              0.0024350278498547137,
+              -0.007550659913214636,
+              9.990921968962002e-05,
+              -0.0005694378747421448,
+              -0.01040646493834278,
+              -0.002095042079189296
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.820969312194192,
+              "position_p95_mm": 2.7292920338589357,
+              "orientation_rmse_deg": 0.30533500569132094,
+              "joint_tracking_rmse_deg": 0.37098731527744827
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.3943660424847648,
+              "position_p95_mm": 1.7671891958507413,
+              "orientation_rmse_deg": 0.3114636030069512
+            }
+          },
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4902288,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.39559999999999995,
+              "wake_lag_p95_ms": 0.6934549999999997,
+              "wake_lag_max_ms": 1.1082999999999998,
+              "virtual_command_age_p95_ms": 10.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              0.0024350278498547137,
+              -0.007550659913214636,
+              9.990921968962002e-05,
+              -0.0005694378747421448,
+              -0.01040646493834278,
+              -0.002095042079189296
+            ],
+            "dynamic": {
+              "position_rmse_mm": 1.820969312194192,
+              "position_p95_mm": 2.7292920338589357,
+              "orientation_rmse_deg": 0.30533500569132094,
+              "joint_tracking_rmse_deg": 0.37098731527744827
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.3943660424847648,
+              "position_p95_mm": 1.7671891958507413,
+              "orientation_rmse_deg": 0.3114636030069512
+            }
+          }
+        ]
+      },
+      {
+        "config": {
+          "link": "limited",
+          "packet_bytes": 1024,
+          "bandwidth_kbps": 512,
+          "latency_ms": 3,
+          "jitter_ms": 1,
+          "ticks": 50,
+          "control_hz": 100.0,
+          "telemetry_hz": 25.0
+        },
+        "rows": [
+          {
+            "algorithm": "Ed25519",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4906409,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.32825,
+              "wake_lag_p95_ms": 0.5915049999999998,
+              "wake_lag_max_ms": 0.8000999999999999,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 7.8967
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 8.647599999999999
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 8.324399999999999
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 8.869
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 7.6319
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              0.0024350278498547137,
+              -0.007550659913214636,
+              9.990921968962002e-05,
+              -0.0005694378747421448,
+              -0.01040646493834278,
+              -0.002095042079189296
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.3598766360865393,
+              "position_p95_mm": 3.7805245983510622,
+              "orientation_rmse_deg": 0.25270712149731933,
+              "joint_tracking_rmse_deg": 0.3884865761118413
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.3943660424847648,
+              "position_p95_mm": 1.7671891958507413,
+              "orientation_rmse_deg": 0.3114636030069512
+            }
+          },
+          {
+            "algorithm": "ML-DSA-65",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4905117,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.3115,
+              "wake_lag_p95_ms": 0.5606099999999999,
+              "wake_lag_max_ms": 0.7146,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": [
+                {
+                  "fixture": "changed",
+                  "accepted": false,
+                  "reason": "bad_signature",
+                  "apply_ms": 6.076
+                },
+                {
+                  "fixture": "robot",
+                  "accepted": false,
+                  "reason": "wrong_robot",
+                  "apply_ms": 7.4257
+                },
+                {
+                  "fixture": "limits",
+                  "accepted": false,
+                  "reason": "invalid_parameters",
+                  "apply_ms": 7.891
+                },
+                {
+                  "fixture": "renewal",
+                  "accepted": true,
+                  "reason": "accepted",
+                  "apply_ms": 8.7609
+                },
+                {
+                  "fixture": "duplicate",
+                  "accepted": false,
+                  "reason": "stale_version",
+                  "apply_ms": 8.458599999999999
+                }
+              ]
+            },
+            "active_offsets_rad": [
+              0.0024350278498547137,
+              -0.007550659913214636,
+              9.990921968962002e-05,
+              -0.0005694378747421448,
+              -0.01040646493834278,
+              -0.002095042079189296
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.3598766360865393,
+              "position_p95_mm": 3.7805245983510622,
+              "orientation_rmse_deg": 0.25270712149731933,
+              "joint_tracking_rmse_deg": 0.3884865761118413
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.3943660424847648,
+              "position_p95_mm": 1.7671891958507413,
+              "orientation_rmse_deg": 0.3114636030069512
+            }
+          },
+          {
+            "algorithm": "idle",
+            "timing": {
+              "ticks": 50,
+              "control_hz": 100.0,
+              "telemetry_packets": 13,
+              "virtual_duration_s": 0.5,
+              "elapsed_to_last_tick_s": 0.4905131,
+              "deadlines_missed": 0,
+              "wake_lag_median_ms": 0.32694999999999996,
+              "wake_lag_p95_ms": 0.8296749999999997,
+              "wake_lag_max_ms": 1.652,
+              "virtual_command_age_p95_ms": 190.0,
+              "management": []
+            },
+            "active_offsets_rad": [
+              0.0024350278498547137,
+              -0.007550659913214636,
+              9.990921968962002e-05,
+              -0.0005694378747421448,
+              -0.01040646493834278,
+              -0.002095042079189296
+            ],
+            "dynamic": {
+              "position_rmse_mm": 2.3598766360865393,
+              "position_p95_mm": 3.7805245983510622,
+              "orientation_rmse_deg": 0.25270712149731933,
+              "joint_tracking_rmse_deg": 0.3884865761118413
+            },
+            "quasistatic": {
+              "position_rmse_mm": 1.3943660424847648,
+              "position_p95_mm": 1.7671891958507413,
+              "orientation_rmse_deg": 0.3114636030069512
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

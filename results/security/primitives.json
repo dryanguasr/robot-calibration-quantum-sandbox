@@ -1,0 +1,877 @@
+{
+  "profile": "pilot",
+  "backend": "OpenSSL 3.5.7 9 Jun 2026",
+  "library": "C:\\Users\\User\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\libcrypto-3.dll",
+  "python": "3.14.6",
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "message_bytes": 512,
+  "seeds": [
+    20261,
+    20262,
+    20263,
+    20264,
+    20265
+  ],
+  "repeats_per_block": 40,
+  "warmups_per_algorithm_per_block": 5,
+  "load_and_bind_wall_ns": 620400,
+  "elapsed_ns": 2545151900,
+  "peak_process_rss_bytes": 37613568,
+  "clock": "QueryPerformanceCounter()",
+  "scope": "Python ctypes + EVP, buffers y contextos por operación; importación DER fuera de la ventana.",
+  "cpu_scope": "Proceso por bloque, incluye DER, validación y recogida de muestras.",
+  "unavailable": {},
+  "warmup_errors": [],
+  "batches": [
+    {
+      "algorithm": "ML-DSA-65",
+      "seed": 20261,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 109375000,
+      "wall_ns": 123786200
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "seed": 20261,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 46875000,
+      "wall_ns": 40519500
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "seed": 20261,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 28517200
+    },
+    {
+      "algorithm": "Ed25519",
+      "seed": 20261,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 23119200
+    },
+    {
+      "algorithm": "X25519",
+      "seed": 20261,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 28141700
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "seed": 20261,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 23551200
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "seed": 20261,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 62500000,
+      "wall_ns": 65385400
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "seed": 20261,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 109375000,
+      "wall_ns": 131461100
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "seed": 20262,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 38150800
+    },
+    {
+      "algorithm": "Ed25519",
+      "seed": 20262,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 24752600
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "seed": 20262,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 27525400
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "seed": 20262,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 93750000,
+      "wall_ns": 94473600
+    },
+    {
+      "algorithm": "X25519",
+      "seed": 20262,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 30988300
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "seed": 20262,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 32616400
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "seed": 20262,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 93750000,
+      "wall_ns": 89929100
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "seed": 20262,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 109375000,
+      "wall_ns": 136646600
+    },
+    {
+      "algorithm": "Ed25519",
+      "seed": 20263,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 32501000
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "seed": 20263,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 140625000,
+      "wall_ns": 137037800
+    },
+    {
+      "algorithm": "X25519",
+      "seed": 20263,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 29308100
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "seed": 20263,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 46875000,
+      "wall_ns": 36871100
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "seed": 20263,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 93750000,
+      "wall_ns": 88732400
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "seed": 20263,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 40491100
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "seed": 20263,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 46875000,
+      "wall_ns": 62518100
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "seed": 20263,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 26467400
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "seed": 20264,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 62500000,
+      "wall_ns": 176834400
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "seed": 20264,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 44289400
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "seed": 20264,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 93750000,
+      "wall_ns": 142665800
+    },
+    {
+      "algorithm": "Ed25519",
+      "seed": 20264,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 19103000
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "seed": 20264,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 31250000,
+      "wall_ns": 20507200
+    },
+    {
+      "algorithm": "X25519",
+      "seed": 20264,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 29162400
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "seed": 20264,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 93750000,
+      "wall_ns": 83867200
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "seed": 20264,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 22175900
+    },
+    {
+      "algorithm": "Ed25519",
+      "seed": 20265,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 17435800
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "seed": 20265,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 78125000,
+      "wall_ns": 72976200
+    },
+    {
+      "algorithm": "X25519",
+      "seed": 20265,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 17383600
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "seed": 20265,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 18653300
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "seed": 20265,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 14767000
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "seed": 20265,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 93750000,
+      "wall_ns": 92117200
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "seed": 20265,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 15625000,
+      "wall_ns": 23623500
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "seed": 20265,
+      "attempts": 40,
+      "failures": 0,
+      "errors": {},
+      "process_cpu_ns": 62500000,
+      "wall_ns": 57477200
+    }
+  ],
+  "sizes": {
+    "ML-DSA-65": {
+      "private_pkcs8_der_bytes": 4098,
+      "public_spki_der_bytes": 1974,
+      "signature_bytes": 3309
+    },
+    "ML-KEM-1024": {
+      "private_pkcs8_der_bytes": 3266,
+      "public_spki_der_bytes": 1590,
+      "ciphertext_bytes": 1568,
+      "shared_secret_bytes": 32
+    },
+    "ML-KEM-768": {
+      "private_pkcs8_der_bytes": 2498,
+      "public_spki_der_bytes": 1206,
+      "ciphertext_bytes": 1088,
+      "shared_secret_bytes": 32
+    },
+    "Ed25519": {
+      "private_pkcs8_der_bytes": 48,
+      "public_spki_der_bytes": 44,
+      "signature_bytes": 64
+    },
+    "X25519": {
+      "private_pkcs8_der_bytes": 48,
+      "public_spki_der_bytes": 44,
+      "shared_secret_bytes": 32
+    },
+    "ML-KEM-512": {
+      "private_pkcs8_der_bytes": 1730,
+      "public_spki_der_bytes": 822,
+      "ciphertext_bytes": 768,
+      "shared_secret_bytes": 32
+    },
+    "ML-DSA-44": {
+      "private_pkcs8_der_bytes": 2626,
+      "public_spki_der_bytes": 1334,
+      "signature_bytes": 2420
+    },
+    "ML-DSA-87": {
+      "private_pkcs8_der_bytes": 4962,
+      "public_spki_der_bytes": 2614,
+      "signature_bytes": 4627
+    }
+  },
+  "operations": [
+    {
+      "algorithm": "Ed25519",
+      "operation": "keygen",
+      "n": 200,
+      "mean_us": 81.9825,
+      "sd_us": 33.931736730348604,
+      "median_us": 72.35,
+      "q1_us": 57.875,
+      "q3_us": 95.1,
+      "p95_us": 154.035,
+      "p99_us": 198.56099999999995,
+      "median_of_block_medians_ci95_us": [
+        58.099999999999994,
+        100.25
+      ]
+    },
+    {
+      "algorithm": "Ed25519",
+      "operation": "sign",
+      "n": 200,
+      "mean_us": 84.2355,
+      "sd_us": 46.26042286195441,
+      "median_us": 76.7,
+      "q1_us": 57.4,
+      "q3_us": 93.6,
+      "p95_us": 148.07999999999998,
+      "p99_us": 339.51899999999983,
+      "median_of_block_medians_ci95_us": [
+        58.1,
+        94.55
+      ]
+    },
+    {
+      "algorithm": "Ed25519",
+      "operation": "verify",
+      "n": 200,
+      "mean_us": 175.125,
+      "sd_us": 85.3959331702046,
+      "median_us": 155.2,
+      "q1_us": 120.7,
+      "q3_us": 197.625,
+      "p95_us": 306.3949999999999,
+      "p99_us": 490.58499999999884,
+      "median_of_block_medians_ci95_us": [
+        120.75,
+        212.35000000000002
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "operation": "keygen",
+      "n": 200,
+      "mean_us": 332.8615,
+      "sd_us": 1057.0075816692524,
+      "median_us": 228.8,
+      "q1_us": 181.95,
+      "q3_us": 280.34999999999997,
+      "p95_us": 481.8899999999998,
+      "p99_us": 1029.3019999999951,
+      "median_of_block_medians_ci95_us": [
+        206.60000000000002,
+        270.0
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "operation": "sign",
+      "n": 200,
+      "mean_us": 1187.055,
+      "sd_us": 2636.4868167029094,
+      "median_us": 741.5,
+      "q1_us": 515.725,
+      "q3_us": 1123.5249999999999,
+      "p95_us": 2342.154999999998,
+      "p99_us": 4460.5569999998725,
+      "median_of_block_medians_ci95_us": [
+        597.5,
+        976.6
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "operation": "verify",
+      "n": 200,
+      "mean_us": 241.1095,
+      "sd_us": 133.60996547458802,
+      "median_us": 216.0,
+      "q1_us": 166.25,
+      "q3_us": 270.82500000000005,
+      "p95_us": 446.4249999999999,
+      "p99_us": 660.3099999999991,
+      "median_of_block_medians_ci95_us": [
+        190.39999999999998,
+        261.5
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "operation": "keygen",
+      "n": 200,
+      "mean_us": 403.52,
+      "sd_us": 385.32010956368583,
+      "median_us": 346.15,
+      "q1_us": 271.425,
+      "q3_us": 432.425,
+      "p95_us": 691.8799999999999,
+      "p99_us": 1107.3449999999848,
+      "median_of_block_medians_ci95_us": [
+        256.2,
+        408.85
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "operation": "sign",
+      "n": 200,
+      "mean_us": 1357.376,
+      "sd_us": 1016.2670875761215,
+      "median_us": 1026.1999999999998,
+      "q1_us": 659.3,
+      "q3_us": 1801.025,
+      "p95_us": 3127.64,
+      "p99_us": 5417.508999999998,
+      "median_of_block_medians_ci95_us": [
+        743.2,
+        1392.85
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "operation": "verify",
+      "n": 200,
+      "mean_us": 360.758,
+      "sd_us": 368.06402277362224,
+      "median_us": 309.5,
+      "q1_us": 237.7,
+      "q3_us": 367.125,
+      "p95_us": 593.1049999999999,
+      "p99_us": 1900.444999999996,
+      "median_of_block_medians_ci95_us": [
+        219.05,
+        358.85
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "operation": "keygen",
+      "n": 200,
+      "mean_us": 460.003,
+      "sd_us": 183.3931222194195,
+      "median_us": 417.45000000000005,
+      "q1_us": 334.05,
+      "q3_us": 539.225,
+      "p95_us": 814.5949999999996,
+      "p99_us": 1057.6659999999997,
+      "median_of_block_medians_ci95_us": [
+        333.2,
+        532.3499999999999
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "operation": "sign",
+      "n": 200,
+      "mean_us": 1606.652,
+      "sd_us": 992.8109955881855,
+      "median_us": 1391.8000000000002,
+      "q1_us": 842.05,
+      "q3_us": 2074.1,
+      "p95_us": 3603.8449999999957,
+      "p99_us": 4340.726999999992,
+      "median_of_block_medians_ci95_us": [
+        1032.3000000000002,
+        1987.95
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "operation": "verify",
+      "n": 200,
+      "mean_us": 443.0935,
+      "sd_us": 163.89583377681382,
+      "median_us": 430.5,
+      "q1_us": 317.075,
+      "q3_us": 538.725,
+      "p95_us": 762.31,
+      "p99_us": 854.1809999999991,
+      "median_of_block_medians_ci95_us": [
+        313.20000000000005,
+        558.35
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "operation": "decapsulate",
+      "n": 200,
+      "mean_us": 151.3805,
+      "sd_us": 70.75652335819429,
+      "median_us": 145.85,
+      "q1_us": 106.35,
+      "q3_us": 183.425,
+      "p95_us": 273.91499999999996,
+      "p99_us": 336.13799999999986,
+      "median_of_block_medians_ci95_us": [
+        88.30000000000001,
+        181.3
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "operation": "encapsulate",
+      "n": 200,
+      "mean_us": 121.8085,
+      "sd_us": 58.356325978065925,
+      "median_us": 116.75,
+      "q1_us": 84.375,
+      "q3_us": 144.1,
+      "p95_us": 219.23499999999999,
+      "p99_us": 287.92499999999916,
+      "median_of_block_medians_ci95_us": [
+        71.15,
+        147.0
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-1024",
+      "operation": "keygen",
+      "n": 200,
+      "mean_us": 171.1175,
+      "sd_us": 89.72361438686706,
+      "median_us": 164.64999999999998,
+      "q1_us": 112.775,
+      "q3_us": 207.65,
+      "p95_us": 314.8549999999999,
+      "p99_us": 515.2099999999992,
+      "median_of_block_medians_ci95_us": [
+        86.4,
+        202.5
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "operation": "decapsulate",
+      "n": 200,
+      "mean_us": 159.50650000000002,
+      "sd_us": 591.5497797458272,
+      "median_us": 101.25,
+      "q1_us": 91.825,
+      "q3_us": 120.675,
+      "p95_us": 209.61999999999972,
+      "p99_us": 357.8019999999967,
+      "median_of_block_medians_ci95_us": [
+        94.55000000000001,
+        128.35
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "operation": "encapsulate",
+      "n": 200,
+      "mean_us": 111.9465,
+      "sd_us": 157.79906626568362,
+      "median_us": 89.19999999999999,
+      "q1_us": 79.275,
+      "q3_us": 109.3,
+      "p95_us": 175.00999999999996,
+      "p99_us": 416.6389999999991,
+      "median_of_block_medians_ci95_us": [
+        79.85,
+        111.75
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-512",
+      "operation": "keygen",
+      "n": 200,
+      "mean_us": 114.343,
+      "sd_us": 66.959968923163,
+      "median_us": 96.6,
+      "q1_us": 87.05,
+      "q3_us": 116.025,
+      "p95_us": 195.01999999999967,
+      "p99_us": 466.21099999999905,
+      "median_of_block_medians_ci95_us": [
+        86.30000000000001,
+        121.9
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "operation": "decapsulate",
+      "n": 200,
+      "mean_us": 117.277,
+      "sd_us": 74.78035489613539,
+      "median_us": 112.6,
+      "q1_us": 82.07499999999999,
+      "q3_us": 136.025,
+      "p95_us": 178.515,
+      "p99_us": 281.72399999999936,
+      "median_of_block_medians_ci95_us": [
+        60.95,
+        140.0
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "operation": "encapsulate",
+      "n": 200,
+      "mean_us": 98.015,
+      "sd_us": 58.99156549028831,
+      "median_us": 91.9,
+      "q1_us": 67.05,
+      "q3_us": 111.89999999999999,
+      "p95_us": 171.08499999999998,
+      "p99_us": 219.69399999999928,
+      "median_of_block_medians_ci95_us": [
+        50.7,
+        114.94999999999999
+      ]
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "operation": "keygen",
+      "n": 200,
+      "mean_us": 126.1125,
+      "sd_us": 111.69053213497088,
+      "median_us": 114.0,
+      "q1_us": 81.65,
+      "q3_us": 137.29999999999998,
+      "p95_us": 229.1799999999998,
+      "p99_us": 574.9919999999976,
+      "median_of_block_medians_ci95_us": [
+        61.35,
+        136.55
+      ]
+    },
+    {
+      "algorithm": "X25519",
+      "operation": "derive",
+      "n": 200,
+      "mean_us": 61.6065,
+      "sd_us": 23.43888466462532,
+      "median_us": 60.0,
+      "q1_us": 46.575,
+      "q3_us": 71.69999999999999,
+      "p95_us": 106.445,
+      "p99_us": 159.16099999999994,
+      "median_of_block_medians_ci95_us": [
+        41.099999999999994,
+        69.55
+      ]
+    },
+    {
+      "algorithm": "X25519",
+      "operation": "keygen",
+      "n": 200,
+      "mean_us": 73.8325,
+      "sd_us": 67.2014469046642,
+      "median_us": 67.9,
+      "q1_us": 52.05,
+      "q3_us": 80.85,
+      "p95_us": 116.915,
+      "p99_us": 158.54799999999958,
+      "median_of_block_medians_ci95_us": [
+        48.35,
+        81.5
+      ]
+    }
+  ],
+  "paired_signatures": [
+    {
+      "algorithm": "ML-DSA-44",
+      "baseline": "Ed25519",
+      "operation": "sign",
+      "blocks": 5,
+      "median_delta_us": 540.8000000000001,
+      "median_ratio": 10.283993115318417,
+      "bootstrap_delta_ci95_us": [
+        526.0,
+        890.35
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-44",
+      "baseline": "Ed25519",
+      "operation": "verify",
+      "blocks": 5,
+      "median_delta_us": 69.64999999999998,
+      "median_ratio": 1.4245920090039392,
+      "bootstrap_delta_ci95_us": [
+        -13.75,
+        132.25
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "baseline": "Ed25519",
+      "operation": "sign",
+      "blocks": 5,
+      "median_delta_us": 916.2,
+      "median_ratio": 12.791738382099828,
+      "bootstrap_delta_ci95_us": [
+        685.1,
+        1330.9499999999998
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "baseline": "Ed25519",
+      "operation": "verify",
+      "blocks": 5,
+      "median_delta_us": 139.34999999999997,
+      "median_ratio": 1.8140786749482403,
+      "bootstrap_delta_ci95_us": [
+        98.30000000000001,
+        185.10000000000002
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "baseline": "Ed25519",
+      "operation": "sign",
+      "blocks": 5,
+      "median_delta_us": 1379.9,
+      "median_ratio": 17.76764199655766,
+      "bootstrap_delta_ci95_us": [
+        974.2000000000002,
+        1893.4
+      ]
+    },
+    {
+      "algorithm": "ML-DSA-87",
+      "baseline": "Ed25519",
+      "operation": "verify",
+      "blocks": 5,
+      "median_delta_us": 271.34999999999997,
+      "median_ratio": 2.7097308488612835,
+      "bootstrap_delta_ci95_us": [
+        183.95000000000005,
+        380.65000000000003
+      ]
+    }
+  ]
+}

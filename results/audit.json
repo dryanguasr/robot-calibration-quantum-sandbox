@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "same_seeds": true,
+  "integrated_calibration_inputs": {
+    "offsets.json": true,
+    "runs.json": true
+  },
+  "robots": [
+    {
+      "seed": 20261,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20262,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20263,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20264,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    },
+    {
+      "seed": 20265,
+      "passed": true,
+      "checks": {
+        "fit_and_signed_train_hash": true,
+        "train_rows_belong_to_train": true,
+        "quantum_observations_and_groups": true,
+        "replay_test_commands": true
+      }
+    }
+  ]
+}

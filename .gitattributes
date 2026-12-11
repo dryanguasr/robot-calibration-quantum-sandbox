@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.ipynb text eol=lf
+*.csv -text
+*.npz binary
+*.png binary
+results/** -text whitespace=trailing-space,space-before-tab,cr-at-eol

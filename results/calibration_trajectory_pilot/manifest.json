@@ -1,0 +1,88 @@
+{
+  "started_utc": "2026-12-11T16:45:56.818723+00:00",
+  "elapsed_s": 10.015324077999821,
+  "git_base": "735316eac90951994b890a5eab6f48291ef93ab6ff057db24770b771337c0ae2",
+  "source_sha256": {
+    "design.py": "3fdeeabb0a39b579ee3eec4c8f6c23df1f4bf48afb63006f9ffa469c1d7c0cfa",
+    "model.py": "2b4f54f80bec38bef3263a585a807af4bdd3a8e6fe666e2a4399db89a1d6a5e1",
+    "pilot_data.py": "3ea66622ddb1f6911a23f3ed738b83607deba5e31f8ce4e3cd392648aeedaf9e",
+    "replay.py": "4ecce0123b50890581ae6c0c08521091e9ddca80b52eec903eb9c3a2c9ef1014",
+    "__init__.py": "5c31a8e0bc967d5371190dba617113b748e75e283d035e2e1d269c41b8044633",
+    "__main__.py": "884a9bab5168aff1a6809f034ef370e328fa5ce4ace61e495083a0720be7c9f5"
+  },
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "processor": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "visible_cpus": 16,
+  "process_peak_rss_bytes": 116715520,
+  "ram_bytes": 16575750144,
+  "profile": "pilot",
+  "seeds": [
+    20261,
+    20262,
+    20263,
+    20264,
+    20265
+  ],
+  "position_scale_m": 0.001,
+  "angle_scale_rad": 0.004363323129985824,
+  "trf_limit_rad": 0.13962634015954636,
+  "selection": "fixed_soft_l1",
+  "dataset_source": {
+    "kind": "archived_simulation",
+    "simulation_dir": "results/simulation",
+    "run_id": "9b06d52a0ede4dfe9906bbec88409f40",
+    "manifest_sha256": "f8f8f51424ba2059f10a49e5a01905d91062c885303bfd5ab4a5e4191c99c2fc",
+    "datasets": [
+      {
+        "seed": 20261,
+        "profile": "L2",
+        "samples": 805,
+        "sha256": {
+          "datasets/20261/observed.npz": "b478adf320a2c2e7a9fdff9eb73e1637624629e826d29a6ec4bb619fec65e0d9",
+          "datasets/20261/evaluation/truth.npz": "a25b88719ab0bd4bd223540fab1b91e89268ddaf4e3698fd85bbd286ffb2bbbd"
+        }
+      },
+      {
+        "seed": 20262,
+        "profile": "L2",
+        "samples": 788,
+        "sha256": {
+          "datasets/20262/observed.npz": "bf5028a4f09a4989c2998b225e3d7a0125e072575a845beb7d6c4f7d19a5a99b",
+          "datasets/20262/evaluation/truth.npz": "00a098c6a978e549f6d00c2679877f48345f281b6eaf806a5a003b3f0a8505c9"
+        }
+      },
+      {
+        "seed": 20263,
+        "profile": "L2",
+        "samples": 803,
+        "sha256": {
+          "datasets/20263/observed.npz": "5be1a04490b60233156b6501db70c09c43e07cd71d4831c0155072f74c3201eb",
+          "datasets/20263/evaluation/truth.npz": "46af4a19d615d3c856d578bee9e6d893ac9c029559f45c2e0969fce7142e6142"
+        }
+      },
+      {
+        "seed": 20264,
+        "profile": "L2",
+        "samples": 797,
+        "sha256": {
+          "datasets/20264/observed.npz": "97ff2b7d5b4546be68056093777b85d7410cfe1007d4a195c6c89f75db509e80",
+          "datasets/20264/evaluation/truth.npz": "c05b23ee0af6e0ff63734916e55c1f7f3871fcbeb27bbcd5e1e8d07214a9d447"
+        }
+      },
+      {
+        "seed": 20265,
+        "profile": "L2",
+        "samples": 796,
+        "sha256": {
+          "datasets/20265/observed.npz": "f67a2a1b820f49f3517a3ea8234c129a67c2cd25a7457fe2ef2521f4581ed2cd",
+          "datasets/20265/evaluation/truth.npz": "c42f640a4d909a3c9d3af1eada7350624eac16a1ff3111dc6af50a123b61cb39"
+        }
+      }
+    ]
+  },
+  "prediction": "all_valid_test_observations",
+  "compensation": "complete_test_trajectories_original_mode_cadence_payload"
+}

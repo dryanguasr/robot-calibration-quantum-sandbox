@@ -1,0 +1,53 @@
+{
+  "profile": "pilot",
+  "seeds": [
+    20261,
+    20262,
+    20263,
+    20264,
+    20265
+  ],
+  "start_utc": "2026-12-11T16:42:24.927288+00:00",
+  "elapsed_s": 19.812203199995565,
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpus": 16,
+  "numpy": "2.5.0",
+  "openssl": "OpenSSL 3.5.7 9 Jun 2026",
+  "git_base": "735316eac90951994b890a5eab6f48291ef93ab6ff057db24770b771337c0ae2",
+  "configs": [
+    {
+      "link": "local",
+      "packet_bytes": 96,
+      "bandwidth_kbps": 10000,
+      "latency_ms": 0.2,
+      "jitter_ms": 0.1,
+      "ticks": 50,
+      "control_hz": 100.0,
+      "telemetry_hz": 25.0
+    },
+    {
+      "link": "limited",
+      "packet_bytes": 1024,
+      "bandwidth_kbps": 512,
+      "latency_ms": 3,
+      "jitter_ms": 1,
+      "ticks": 50,
+      "control_hz": 100.0,
+      "telemetry_hz": 25.0
+    }
+  ],
+  "source_sha256": {
+    "__init__.py": "d8b8f45e21b28744a3b65eb0962eb9ce5b3fe06a165b4907cd6ca68dbc5f582b",
+    "__main__.py": "8543a870c20fd49b88c3a152f9735c60b240d316b92c87701985ba18b904b34d",
+    "figure.py": "7f503815c1e06dec35cd1e62a38dbbeba4e98be90ccc0fb0efca9924ac8e72b0",
+    "protection.py": "f5bdad8c6cae09019f27ad76e6f035f0a87615482538e599cb2dbb4a8d73f9c0",
+    "scenario.py": "345f014fd80a835e6d250137a24b739e9965dfe9f292dedc39c285132dc786ee",
+    "timing.py": "6f21263f2abfaa6b79bc7dfb77815121ae2709139839c61e04a1b4dbe4d46138"
+  },
+  "calibration_input_sha256": {
+    "offsets.json": "b068783f5b3b1b5cb04092d02e79bfe7a4adb78040e57a662ebba85208321e28",
+    "runs.json": "43dec52065e93827e661d4fbf0ec20311e39b98f4040e9e3f4615e02319f3b76"
+  }
+}

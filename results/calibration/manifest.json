@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-12-11T16:38:56.410652+00:00",
+  "elapsed_s": 7.277680164000003,
+  "git_base": "735316eac90951994b890a5eab6f48291ef93ab6ff057db24770b771337c0ae2",
+  "source_sha256": {
+    "design.py": "3fdeeabb0a39b579ee3eec4c8f6c23df1f4bf48afb63006f9ffa469c1d7c0cfa",
+    "model.py": "2b4f54f80bec38bef3263a585a807af4bdd3a8e6fe666e2a4399db89a1d6a5e1",
+    "__init__.py": "5c31a8e0bc967d5371190dba617113b748e75e283d035e2e1d269c41b8044633",
+    "__main__.py": "c90047e0250dfc145b652714a4bbb51d9380f31881420b697973bdbe09633a06"
+  },
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.11.4",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "processor": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "visible_cpus": 16,
+  "process_peak_rss_bytes": 114335744,
+  "ram_bytes": 16575750144,
+  "profile": "pilot",
+  "seeds": [
+    20261,
+    20262,
+    20263,
+    20264,
+    20265
+  ],
+  "position_scale_m": 0.001,
+  "angle_scale_rad": 0.004363323129985824,
+  "trf_limit_rad": 0.13962634015954636,
+  "selection": "fixed_soft_l1"
+}

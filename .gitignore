@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv*/
+.cache/
+.mplconfig/
+*.egg-info/
+build/
+dist/
+*.pem
+*.key
+*.p12
+*.pfx
+runs/

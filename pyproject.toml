@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robot-calibration-quantum-sandbox"
+version = "0.1.0"
+description = "Banco experimental de calibración 6R, diseño de poses y protección de calibraciones"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+quantum = ["qiskit>=2", "qiskit-aer>=0.17"]
+
+[project.scripts]
+robot-testbed = "robot_testbed.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
